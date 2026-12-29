@@ -1,5 +1,5 @@
 {
- "aviso": "Fontes divergem sobre o tempo: há previsão de até 35 °C hoje em São Luís. A rajada de vento ficou de fora por falta de confirmação. Só uma fonte: a temporada de Pão com Ovo, o recurso sobre os ônibus e a versão da Secretaria de Saúde sobre a limpeza.",
+ "aviso": "Fontes divergem sobre o tempo: há previsão de até 35 °C hoje em São Luís. A rajada de vento ficou de fora por falta de confirmação. Só uma fonte: a temporada de Pão com Ovo, os números do Rio e a versão da Secretaria de Saúde sobre a limpeza.",
  "data": "2026-12-29",
  "dia": [
   {
@@ -18,44 +18,6 @@
    ],
    "texto": "O novo aviso do Inmet vale durante toda esta quarta-feira, dia 30, para 2.387 municípios de 15 estados e do Distrito Federal. As temperaturas podem ficar 5 °C acima da média. A lista não cobre todas as cidades de cada estado.",
    "titulo": "Alerta vermelho de calor volta a incluir áreas do Maranhão"
-  },
-  {
-   "chapeu": "Brasil",
-   "continua": false,
-   "efeito": "com menos gente disponível, contratar e segurar bons profissionais tende a ficar mais difícil.",
-   "fontes": [
-    {
-     "nome": "Jovem Pan",
-     "url": "https://jovempan.com.br/economia/instituto-brasileiro-de-geografia-e-estatistica-dados-desemprego/"
-    },
-    {
-     "nome": "Money Times",
-     "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-29-12-26-davs/"
-    }
-   ],
-   "texto": "O IBGE contou 5,5 milhões de pessoas em busca de trabalho no trimestre até novembro. A taxa era de 5,3% no trimestre encerrado em agosto.",
-   "titulo": "Desemprego cai a 5% e chega ao menor nível desde 2012"
-  },
-  {
-   "chapeu": "Brasil",
-   "continua": false,
-   "efeito": "se a sua área for abrir vaga de entrada, vale consultar o RH. A vaga precisa ser nova.",
-   "fontes": [
-    {
-     "nome": "Senado Notícias",
-     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/retomada-lei-do-primeiro-emprego-com-encargo-menor-na-contratacao-de-jovens"
-    },
-    {
-     "nome": "Metrópoles",
-     "url": "https://www.metropoles.com/brasil/congresso-derruba-veto-e-cria-contrato-de-primeiro-emprego-com-fgts-menor"
-    },
-    {
-     "nome": "Fatos de Mato Grosso",
-     "url": "https://www.fatosdematogrosso.com.br/sem-rotulo/lei-do-primeiro-emprego-entra-em-vigor-e-reduz-fgts-e-inss-para-contratar-jovens-de-18-a-29-anos/21736"
-    }
-   ],
-   "texto": "A Lei 15.601 saiu hoje no Diário Oficial, após o Congresso derrubar o veto do presidente. Ela reduz o FGTS e a contribuição ao INSS de quem contrata jovens sem carteira assinada anterior, em contratos de até dois anos.",
-   "titulo": "Lei do primeiro emprego já vale para jovens de 18 a 29 anos"
   },
   {
    "chapeu": "Mundo",
@@ -77,8 +39,12 @@
  "especiais": [
   {
    "continua": false,
-   "efeito": "se o seu contrato de aluguel usa o IGP-M e vence em janeiro, esse é o reajuste a conferir.",
+   "efeito": "se o seu aluguel é corrigido pelo IGP-M e o contrato vence em janeiro, confira esse reajuste.",
    "fontes": [
+    {
+     "nome": "Jovem Pan",
+     "url": "https://jovempan.com.br/economia/instituto-brasileiro-de-geografia-e-estatistica-dados-desemprego/"
+    },
     {
      "nome": "Money Times",
      "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-29-12-26-davs/"
@@ -89,8 +55,8 @@
     }
    ],
    "tema": "Economia",
-   "texto": "O índice da FGV subiu 0,43% em dezembro, depois de avançar 1,24% em novembro.",
-   "titulo": "IGP-M fecha o ano em 6,73%"
+   "texto": "O IBGE contou 5,5 milhões de pessoas em busca de trabalho no trimestre até novembro. Outro dado do dia: o IGP-M, da FGV, subiu 0,43% em dezembro e fechou o ano em 6,73%.",
+   "titulo": "Desemprego cai a 5% e chega ao menor nível desde 2012"
   },
   {
    "continua": false,
@@ -172,6 +138,60 @@
    "tema": "Cultura maranhense",
    "texto": "A comédia maranhense terá quatro sessões no Teatro Arthur Azevedo, de 7 a 10 de janeiro. O ator Charles Júnior retoma o personagem que havia deixado há oito anos.",
    "titulo": "Pão com Ovo faz 15 anos e traz Zé Maria de volta ao palco"
+  },
+  {
+   "continua": false,
+   "efeito": "se a sua área for abrir vaga de entrada, vale consultar o RH. A vaga precisa ser nova.",
+   "fontes": [
+    {
+     "nome": "Senado Notícias",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/retomada-lei-do-primeiro-emprego-com-encargo-menor-na-contratacao-de-jovens"
+    },
+    {
+     "nome": "Francês News",
+     "url": "https://francesnews.com.br/post/2026/12/29/51171-nova-lei-cria-contrato-de-primeiro-emprego"
+    },
+    {
+     "nome": "Atlas Público",
+     "url": "https://atlaspublico.com.br/noticias/lei-15-601-promulgada-pelo-senado-apos-veto-derrubado-cria-115627"
+    }
+   ],
+   "tema": "Carreira e gestão",
+   "texto": "A Lei 15.601 saiu hoje no Diário Oficial, após o Congresso derrubar o veto do presidente. Ela reduz o FGTS e a contribuição ao INSS nos contratos de até dois anos com jovens sem carteira assinada anterior. O limite geral é de 10% do quadro.",
+   "titulo": "Lei do primeiro emprego já vale para jovens de 18 a 29 anos"
+  },
+  {
+   "continua": false,
+   "efeito": "quem tem parcela pendente deve pedir à escola a correção dos dados. Há pagamentos previstos de março a junho.",
+   "fontes": [
+    {
+     "nome": "Ceará Agora",
+     "url": "https://cearaagora.com.br/mec-conclui-nesta-segunda-feira-pagamento-de-parcela-do-pe-de-meia-para-quase-4-milhoes-de-estudantes/"
+    },
+    {
+     "nome": "Brasil em Folhas",
+     "url": "https://brasilemfolhas.com.br/2026/12/mec-preve-pagamentos-de-parcelas-do-pe-de-meia-em-2027/"
+    }
+   ],
+   "tema": "Educação",
+   "texto": "O MEC previa concluir ontem a última parcela de 2026. A próxima sai de 25 de janeiro a 1º de fevereiro. O incentivo de R$ 1.000 pela aprovação e os R$ 200 do Enem ficam para 22 de fevereiro a 1º de março.",
+   "titulo": "Pé-de-Meia fecha o ano e já tem datas para 2027"
+  },
+  {
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "O Cafezinho",
+     "url": "https://www.ocafezinho.com/2026-12-29/rio-de-janeiro-bate-novo-recorde-de-turistas-estrangeiros-em-2026"
+    },
+    {
+     "nome": "Agência Gov",
+     "url": "https://agenciagov.ebc.com.br/noticias/202612/brasil-supera-8-2-milhoes-de-turistas-estrangeiros-em-2026-e-antecipa-meta-prevista-para-o-proximo-ano"
+    }
+   ],
+   "tema": "Turismo e viagens",
+   "texto": "O estado recebeu 2,18 milhões de visitantes de outros países de janeiro a novembro, 10,8% a mais que no mesmo período de 2025. No Brasil inteiro foram 8,27 milhões, acima da meta oficial prevista para 2027.",
+   "titulo": "Rio fica perto de bater o próprio recorde de turistas estrangeiros"
   }
  ],
  "indicadores": [
@@ -217,10 +237,14 @@
     },
     {
      "nome": "O Imparcial",
+     "url": "https://oimparcial.com.br/noticias/2026/12/mp-recorre-para-restabelecer-subsidio-dos-onibus-sem-subir-a-tarifa-em-sao-luis/"
+    },
+    {
+     "nome": "O Imparcial",
      "url": "https://oimparcial.com.br/noticias/2026/12/rodoviarios-encerram-greve-e-onibus-voltam-a-circular-normalmente-na-grande-sao-luis/"
     }
    ],
-   "texto": "O órgão recorreu da decisão que, no dia 24, suspendeu o reajuste do repasse da Prefeitura às empresas. O valor, de R$ 1,35, subiria para R$ 2,15 em janeiro. A paralisação parcial de rodoviários terminou no mesmo dia 24.",
+   "texto": "O órgão recorreu da decisão que, no dia 24, suspendeu o aumento do repasse da Prefeitura às empresas. O valor, hoje de R$ 1,35 por passageiro, subiria aos poucos até R$ 2,15. A paralisação parcial de rodoviários terminou no mesmo dia 24.",
    "titulo": "Ministério Público tenta retomar subsídio maior para os ônibus"
   },
   {
@@ -239,23 +263,6 @@
    ],
    "texto": "A Prefeitura abre os portões às 17h amanhã e na quinta, com arrocha, forró e pagode. Na quinta, o Estado faz outra festa gratuita na Litorânea, das 18h até a madrugada, só com artistas maranhenses.",
    "titulo": "Festa da virada em São Luís começa amanhã na Praia Grande"
-  },
-  {
-   "chapeu": "Cidade",
-   "continua": false,
-   "efeito": "quem tem atendimento na Sedepe ou na secretaria de Pesca, no mesmo prédio, deve confirmar o local.",
-   "fontes": [
-    {
-     "nome": "Imirante",
-     "url": "https://imirante.com/noticias/sao-luis/2026/12/27/incendio-atinge-predio-secretaria-governo-maranhao"
-    },
-    {
-     "nome": "Difusora News",
-     "url": "https://difusoranews.com/predio-da-sedepe-e-atingido-por-incendio-em-sao-luis/"
-    }
-   ],
-   "texto": "O fogo atingiu uma sala da Sedepe, a secretaria de Desenvolvimento Econômico, na noite de domingo, dia 27. Ninguém se feriu. O prédio fica fechado até a avaliação da Defesa Civil, e a causa ainda será apurada.",
-   "titulo": "Incêndio interdita prédio de secretaria estadual no Calhau"
   }
  ],
  "manchete": {
@@ -282,10 +289,14 @@
    {
     "nome": "Canal Rural",
     "url": "https://www.canalrural.com.br/economia/ibovespa-fecha-estavel-e-dolar-comercial-sobe-057/"
+   },
+   {
+    "nome": "O Cafezinho",
+    "url": "https://www.ocafezinho.com/2026-12-29/conselho-de-seguranca-da-onu-se-reune-na-terca-sobre-o-ataque-a-cuba"
    }
   ],
   "linha": "Havana rompeu relações com Washington e diz que não se rende; Lula cobrou reação do Conselho de Segurança",
-  "texto": "Os Estados Unidos bombardearam na madrugada de segunda-feira, dia 28, instalações militares e um estaleiro no porto de Havana. Donald Trump disse que o alvo era um programa de drones e mísseis e ameaçou um novo ataque se Cuba reagir.\nCuba relatou um ferido, nega que houvesse material ofensivo no local e rompeu as relações diplomáticas. O presidente Miguel Díaz-Canel descartou atacar os americanos, mas recusou negociar sob pressão. Aviões militares dos Estados Unidos voltaram a sobrevoar a região nesta madrugada.\nO Conselho de Segurança se reúne ao meio-dia de Brasília, a pedido de China e Rússia. O presidente Lula chamou o ataque de inaceitável. A América Latina se dividiu: Brasil e México rejeitaram a operação, enquanto Argentina e Colômbia a apoiaram.",
+  "texto": "Os Estados Unidos bombardearam na madrugada de segunda-feira, dia 28, instalações militares e um estaleiro no porto de Havana. Donald Trump disse que o alvo era um programa de drones e mísseis e ameaçou um novo ataque se Cuba reagir.\nCuba relatou um ferido, nega que houvesse material ofensivo no local e rompeu as relações diplomáticas. O presidente Miguel Díaz-Canel descartou atacar os americanos, mas recusou negociar sob pressão. Aviões militares dos Estados Unidos voltaram a sobrevoar a região nesta madrugada.\nO Conselho de Segurança se reúne ao meio-dia de Brasília, a pedido de Cuba, China e Rússia. O presidente Lula chamou o ataque de inaceitável. A América Latina se dividiu: Brasil e México rejeitaram a operação, enquanto Argentina e Colômbia a apoiaram.",
   "titulo": "ONU discute hoje o ataque dos Estados Unidos a Cuba"
  },
  "pregao_nota": "28/12; alumínio, 24/12",
