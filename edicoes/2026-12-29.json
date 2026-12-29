@@ -1,0 +1,329 @@
+{
+ "aviso": "Fontes divergem sobre o tempo: há previsão de até 35 °C hoje em São Luís. A rajada de vento ficou de fora por falta de confirmação. Só uma fonte: a temporada de Pão com Ovo, o recurso sobre os ônibus e a versão da Secretaria de Saúde sobre a limpeza.",
+ "data": "2026-12-29",
+ "dia": [
+  {
+   "chapeu": "Brasil",
+   "continua": false,
+   "efeito": "se for viajar pelo interior, confira no Inmet se o destino está na lista, leve água e evite o sol forte.",
+   "fontes": [
+    {
+     "nome": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/inmet-emite-alerta-vermelho-de-onda-de-calor-em-15-estados"
+    },
+    {
+     "nome": "NC News",
+     "url": "https://ncnews.com.br/2026/12/28/onda-de-calor-inmet-alerta-vermelho/"
+    }
+   ],
+   "texto": "O novo aviso do Inmet vale durante toda esta quarta-feira, dia 30, para 2.387 municípios de 15 estados e do Distrito Federal. As temperaturas podem ficar 5 °C acima da média. A lista não cobre todas as cidades de cada estado.",
+   "titulo": "Alerta vermelho de calor volta a incluir áreas do Maranhão"
+  },
+  {
+   "chapeu": "Brasil",
+   "continua": false,
+   "efeito": "com menos gente disponível, contratar e segurar bons profissionais tende a ficar mais difícil.",
+   "fontes": [
+    {
+     "nome": "Jovem Pan",
+     "url": "https://jovempan.com.br/economia/instituto-brasileiro-de-geografia-e-estatistica-dados-desemprego/"
+    },
+    {
+     "nome": "Money Times",
+     "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-29-12-26-davs/"
+    }
+   ],
+   "texto": "O IBGE contou 5,5 milhões de pessoas em busca de trabalho no trimestre até novembro. A taxa era de 5,3% no trimestre encerrado em agosto.",
+   "titulo": "Desemprego cai a 5% e chega ao menor nível desde 2012"
+  },
+  {
+   "chapeu": "Brasil",
+   "continua": false,
+   "efeito": "se a sua área for abrir vaga de entrada, vale consultar o RH. A vaga precisa ser nova.",
+   "fontes": [
+    {
+     "nome": "Senado Notícias",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/retomada-lei-do-primeiro-emprego-com-encargo-menor-na-contratacao-de-jovens"
+    },
+    {
+     "nome": "Metrópoles",
+     "url": "https://www.metropoles.com/brasil/congresso-derruba-veto-e-cria-contrato-de-primeiro-emprego-com-fgts-menor"
+    },
+    {
+     "nome": "Fatos de Mato Grosso",
+     "url": "https://www.fatosdematogrosso.com.br/sem-rotulo/lei-do-primeiro-emprego-entra-em-vigor-e-reduz-fgts-e-inss-para-contratar-jovens-de-18-a-29-anos/21736"
+    }
+   ],
+   "texto": "A Lei 15.601 saiu hoje no Diário Oficial, após o Congresso derrubar o veto do presidente. Ela reduz o FGTS e a contribuição ao INSS de quem contrata jovens sem carteira assinada anterior, em contratos de até dois anos.",
+   "titulo": "Lei do primeiro emprego já vale para jovens de 18 a 29 anos"
+  },
+  {
+   "chapeu": "Mundo",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "AP, via ABC News",
+     "url": "https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104"
+    },
+    {
+     "nome": "Euronews",
+     "url": "https://www.euronews.com/2026/12/29/russian-strikes-kill-three-in-ukraines-northeast-as-kyiv-and-moscow-prepare-prisoner-swap"
+    }
+   ],
+   "texto": "A troca deve começar amanhã, e uma trégua de Ano-Novo está prevista do dia 31 ao dia 2. Mesmo assim, Kiev diz que Moscou prepara um grande ataque com mísseis. Na segunda-feira, um drone russo matou três pessoas na região de Sumy.",
+   "titulo": "Rússia e Ucrânia devem trocar 700 prisioneiros nesta semana"
+  }
+ ],
+ "especiais": [
+  {
+   "continua": false,
+   "efeito": "se o seu contrato de aluguel usa o IGP-M e vence em janeiro, esse é o reajuste a conferir.",
+   "fontes": [
+    {
+     "nome": "Money Times",
+     "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-29-12-26-davs/"
+    },
+    {
+     "nome": "Marcas e Mercados",
+     "url": "https://marcasemercados.com.br/desemprego-5-igp-m-fecha-2026-673/"
+    }
+   ],
+   "tema": "Economia",
+   "texto": "O índice da FGV subiu 0,43% em dezembro, depois de avançar 1,24% em novembro.",
+   "titulo": "IGP-M fecha o ano em 6,73%"
+  },
+  {
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2026/12/28/inteligencia-artificial/china-avanca-para-criar-primeira-lei-nacional-abrangente-sobre-ia"
+    },
+    {
+     "nome": "Antihype",
+     "url": "https://antihype.com.br/c/ia/china-lei-de-ia-projeto-legislativo-ia-critica/"
+    }
+   ],
+   "tema": "Tecnologia e IA",
+   "texto": "O projeto chegou ontem ao Legislativo com 81 artigos e regras especiais para sistemas considerados críticos. Ainda não vale como lei.",
+   "titulo": "China começa a analisar sua primeira lei geral de IA"
+  },
+  {
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "PublishNews",
+     "url": "https://www.publishnews.com.br/materias/2026/12/22/clarice-lispector-lidera-a-lista-nielsen-publishnews-pela-primeira-vez-em-2026/"
+    },
+    {
+     "nome": "O Povo",
+     "url": "https://opovo.com.br/vidaearte/2026/12/25/livros-de-2026-veja-os-destaques-do-ano-de-socorro-acioli-a-adaptacoes.html"
+    }
+   ],
+   "tema": "Livros e escrita",
+   "texto": "A hora da estrela saiu do 14º lugar e assumiu a lista Nielsen-PublishNews divulgada no dia 22, com vendas 99% maiores. No ano, o varejo de livros faturou cerca de R$ 2,62 bilhões, alta de 12,6%.",
+   "titulo": "Clarice Lispector chega ao topo dos mais vendidos"
+  },
+  {
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Mining.com",
+     "url": "https://www.mining.com/web/lme-further-cuts-aluminum-backwardation-cap-in-response-to-squeeze/"
+    },
+    {
+     "nome": "Westmetall",
+     "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash"
+    }
+   ],
+   "tema": "Indústria e alumínio",
+   "texto": "A LME cortou de 0,5% para 0,25% ao dia o teto do prêmio pela entrega imediata. Hoje é o primeiro pregão com a regra, do dia 24. O metal à vista caiu de US$ 2.895 no dia 21 para US$ 2.657 no 24.",
+   "titulo": "Bolsa de Londres aperta de novo a regra do alumínio"
+  },
+  {
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/sao-silvestre-antecipa-largada-por-causa-do-calor-veja-novos-horarios"
+    },
+    {
+     "nome": "CartaCapital",
+     "url": "https://www.cartacapital.com.br/esporte/forte-calor-faz-organizacao-antecipar-largadas-da-sao-silvestre-2026/"
+    },
+    {
+     "nome": "Terra",
+     "url": "https://www.terra.com.br/vida-e-estilo/autocuidado/sao-silvestre-2026-muda-horarios-por-causa-do-calor-veja-a-nova-largada,e115b4d3a7404cb4153b3ebf8d3607d3zhgp10d9.html"
+    }
+   ],
+   "tema": "Esportes",
+   "texto": "A organização mudou os horários da corrida de quinta-feira, dia 31, em São Paulo, a pedido da Confederação Brasileira de Atletismo. A elite feminina sai às 6h, a masculina às 6h10 e o pelotão geral a partir das 6h15.",
+   "titulo": "Calor antecipa a largada da São Silvestre para as 5h50"
+  },
+  {
+   "continua": false,
+   "efeito": "os ingressos estão à venda na Ticketbolt. As sessões são às 20h de quinta a sábado e às 17h no domingo.",
+   "fontes": [
+    {
+     "nome": "Jornal Pequeno",
+     "url": "https://jornalpequeno.com.br/2026/12/28/com-o-retorno-de-ze-maria-pao-com-ovo-celebra-15-anos-em-temporada-no-taa/"
+    }
+   ],
+   "tema": "Cultura maranhense",
+   "texto": "A comédia maranhense terá quatro sessões no Teatro Arthur Azevedo, de 7 a 10 de janeiro. O ator Charles Júnior retoma o personagem que havia deixado há oito anos.",
+   "titulo": "Pão com Ovo faz 15 anos e traz Zé Maria de volta ao palco"
+  }
+ ],
+ "indicadores": [
+  {
+   "nome": "Dólar",
+   "valor": "R$ 5,68"
+  },
+  {
+   "nome": "Ibovespa",
+   "valor": "166.997"
+  },
+  {
+   "nome": "Alumínio",
+   "valor": "US$ 2.657"
+  }
+ ],
+ "local": [
+  {
+   "chapeu": "Saúde",
+   "continua": false,
+   "efeito": "a paralisação é da limpeza, não dos médicos. Se o caso não for urgente, ligue antes de ir.",
+   "fontes": [
+    {
+     "nome": "Jornal Pequeno",
+     "url": "https://jornalpequeno.com.br/2026/12/28/terceirizados-do-socorrao-ii-e-hospital-da-crianca-entram-em-greve/"
+    },
+    {
+     "nome": "Difusora News",
+     "url": "https://difusoranews.com/cerca-de-200-trabalhadores-da-limpeza-hospitalar-cruzam-os-bracos-em-sao-luis/"
+    }
+   ],
+   "texto": "Terceirizados do Socorrão II, do Hospital da Criança e de outras unidades cruzaram os braços ontem e cobram 13º e férias. A Secretaria de Saúde nega dever à empresa e diz que as equipes já voltaram ao trabalho.",
+   "titulo": "Limpeza de hospitais de São Luís parou ontem por atraso de pagamento"
+  },
+  {
+   "chapeu": "Transporte",
+   "continua": false,
+   "efeito": "a tarifa continua em R$ 4,20, mas o impasse mantém o risco de novas paralisações.",
+   "fontes": [
+    {
+     "nome": "Jornal Pequeno",
+     "url": "https://jornalpequeno.com.br/2026/12/28/mpma-recorre-para-restabelecer-subsidio-do-transporte-coletivo-em-sao-luis/"
+    },
+    {
+     "nome": "O Imparcial",
+     "url": "https://oimparcial.com.br/noticias/2026/12/rodoviarios-encerram-greve-e-onibus-voltam-a-circular-normalmente-na-grande-sao-luis/"
+    }
+   ],
+   "texto": "O órgão recorreu da decisão que, no dia 24, suspendeu o reajuste do repasse da Prefeitura às empresas. O valor, de R$ 1,35, subiria para R$ 2,15 em janeiro. A paralisação parcial de rodoviários terminou no mesmo dia 24.",
+   "titulo": "Ministério Público tenta retomar subsídio maior para os ônibus"
+  },
+  {
+   "chapeu": "Cidade",
+   "continua": false,
+   "efeito": "os dois pontos ficam longe um do outro. Escolha um e combine a volta antes.",
+   "fontes": [
+    {
+     "nome": "Cachorrão TV",
+     "url": "https://www.cachorraotv.com.br/post/r%C3%A9veillon-em-s%C3%A3o-lu%C3%ADs-ter%C3%A1-mais-de-10-horas-de-shows-na-litor%C3%A2nea-e-dois-dias-de-festa-na-praia-gran"
+    },
+    {
+     "nome": "G1, via Kiosk News",
+     "url": "https://kiosknews.app/article/6b1a0e6bed3db42c"
+    }
+   ],
+   "texto": "A Prefeitura abre os portões às 17h amanhã e na quinta, com arrocha, forró e pagode. Na quinta, o Estado faz outra festa gratuita na Litorânea, das 18h até a madrugada, só com artistas maranhenses.",
+   "titulo": "Festa da virada em São Luís começa amanhã na Praia Grande"
+  },
+  {
+   "chapeu": "Cidade",
+   "continua": false,
+   "efeito": "quem tem atendimento na Sedepe ou na secretaria de Pesca, no mesmo prédio, deve confirmar o local.",
+   "fontes": [
+    {
+     "nome": "Imirante",
+     "url": "https://imirante.com/noticias/sao-luis/2026/12/27/incendio-atinge-predio-secretaria-governo-maranhao"
+    },
+    {
+     "nome": "Difusora News",
+     "url": "https://difusoranews.com/predio-da-sedepe-e-atingido-por-incendio-em-sao-luis/"
+    }
+   ],
+   "texto": "O fogo atingiu uma sala da Sedepe, a secretaria de Desenvolvimento Econômico, na noite de domingo, dia 27. Ninguém se feriu. O prédio fica fechado até a avaliação da Defesa Civil, e a causa ainda será apurada.",
+   "titulo": "Incêndio interdita prédio de secretaria estadual no Calhau"
+  }
+ ],
+ "manchete": {
+  "chapeu": "Mundo",
+  "continua": false,
+  "efeito": "o dólar subiu 0,57% ontem, em um dia marcado pela tensão. Quem tem compra ou viagem em moeda estrangeira deve acompanhar a cotação.",
+  "fontes": [
+   {
+    "nome": "O Tempo, com AFP",
+    "url": "https://www.otempo.com.br/mundo/2026/12/29/cuba-diz-que-nao-vai-se-render-diante-de-ameacas-de-novos-ataques-de-trump"
+   },
+   {
+    "nome": "Metrópoles",
+    "url": "https://www.metropoles.com/mundo/conselho-da-onu-se-reune-nesta-terca-para-discutir-ataque-dos-eua-em-cuba"
+   },
+   {
+    "nome": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba"
+   },
+   {
+    "nome": "Exame",
+    "url": "https://exame.com/mundo/cuba-diz-que-nao-vai-se-render-apos-trump-ameacar-novos-ataques/"
+   },
+   {
+    "nome": "Canal Rural",
+    "url": "https://www.canalrural.com.br/economia/ibovespa-fecha-estavel-e-dolar-comercial-sobe-057/"
+   }
+  ],
+  "linha": "Havana rompeu relações com Washington e diz que não se rende; Lula cobrou reação do Conselho de Segurança",
+  "texto": "Os Estados Unidos bombardearam na madrugada de segunda-feira, dia 28, instalações militares e um estaleiro no porto de Havana. Donald Trump disse que o alvo era um programa de drones e mísseis e ameaçou um novo ataque se Cuba reagir.\nCuba relatou um ferido, nega que houvesse material ofensivo no local e rompeu as relações diplomáticas. O presidente Miguel Díaz-Canel descartou atacar os americanos, mas recusou negociar sob pressão. Aviões militares dos Estados Unidos voltaram a sobrevoar a região nesta madrugada.\nO Conselho de Segurança se reúne ao meio-dia de Brasília, a pedido de China e Rússia. O presidente Lula chamou o ataque de inaceitável. A América Latina se dividiu: Brasil e México rejeitaram a operação, enquanto Argentina e Colômbia a apoiaram.",
+  "titulo": "ONU discute hoje o ataque dos Estados Unidos a Cuba"
+ },
+ "pregao_nota": "28/12; alumínio, 24/12",
+ "tempo": {
+  "chuva": 84,
+  "condicao": "chuva",
+  "dias": [
+   {
+    "chuva": 63,
+    "condicao": "chuva",
+    "data": "2026-12-30",
+    "max": 33,
+    "min": 27
+   },
+   {
+    "chuva": 70,
+    "condicao": "chuva",
+    "data": "2026-12-31",
+    "max": 33,
+    "min": 27
+   },
+   {
+    "chuva": 35,
+    "condicao": "chuva",
+    "data": "2027-01-01",
+    "max": 34,
+    "min": 27
+   },
+   {
+    "chuva": 63,
+    "condicao": "chuva",
+    "data": "2027-01-02",
+    "max": 32,
+    "min": 27
+   }
+  ],
+  "max": 33,
+  "min": 27,
+  "resumo": "Dia quente e de muitas nuvens, com chuva fraca provável. Saia com guarda-chuva."
+ }
+}

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-cor="nevoa"><head><meta charset="utf-8">
+<title>Arm News</title>
+<meta name="description" content="Jornal diário com o tempo em São Luís, notícias locais, do Brasil e do mundo.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="theme-color" content="#0f3a66">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>try{const c=localStorage.getItem('armnews-cor');if(/^(nevoa|cinza|noite|grafite)$/.test(c))document.documentElement.dataset.cor=c}catch{}</script>
+<style>
+@font-face{font-family:'Libre Franklin';font-weight:400;font-display:swap;src:url(fontes/lf400.woff2) format('woff2')}
+@font-face{font-family:'Libre Franklin';font-weight:600;font-display:swap;src:url(fontes/lf600.woff2) format('woff2')}
+@font-face{font-family:'Libre Franklin';font-weight:700;font-display:swap;src:url(fontes/lf700.woff2) format('woff2')}
+@font-face{font-family:'Libre Franklin';font-weight:900;font-display:swap;src:url(fontes/lf900.woff2) format('woff2')}
+@font-face{font-family:'Newsreader';font-weight:400;font-display:swap;src:url(fontes/nr400.woff2) format('woff2')}
+@font-face{font-family:'Newsreader';font-weight:700;font-display:swap;src:url(fontes/nr700.woff2) format('woff2')}
+:root{--bg:#f1f1ee;--cx:#fafaf8;--ink:#17191c;--mu:#575b61;--ac:#0f4c8a;--fx:#0f3a66;--fio:#c9cac7;color-scheme:light}
+[data-cor=cinza]{--bg:#dfe2e4;--cx:#eceeef;--ink:#15181b;--mu:#4b5157;--ac:#9c1f2b;--fx:#7d1622;--fio:#b4b9bd}
+[data-cor=noite]{--bg:#0f1a26;--cx:#182636;--ink:#eef2f5;--mu:#a9b6c2;--ac:#7cc0f5;--fx:#1c3d5c;--fio:#33475b;color-scheme:dark}
+[data-cor=grafite]{--bg:#1b1c1e;--cx:#27292c;--ink:#f0f0ee;--mu:#b3b4b3;--ac:#ff9b85;--fx:#4a2c28;--fio:#45484c;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Newsreader,Georgia,serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h2,h3{font-weight:700;line-height:1.1;text-wrap:balance;overflow-wrap:break-word}
+a{color:var(--ac);text-underline-offset:3px}
+button,input{font:600 15px "Libre Franklin",Arial,sans-serif;color:var(--ink);min-height:44px;border:1px solid var(--fio);background:var(--cx);border-radius:4px;padding:6px 14px}
+input{font-size:16px;font-weight:400}button{cursor:pointer}button:hover:not(:disabled){border-color:var(--ink)}button:disabled{opacity:.4;cursor:default}
+button[aria-pressed=true],button[aria-expanded=true]{background:var(--fx);color:#fff;border-color:var(--fx)}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.folha{max-width:1240px;margin:auto;padding:16px max(16px,3vw) 40px}
+.sans,.chapeu,.fontes,footer,.efeito{font-family:"Libre Franklin",Arial,sans-serif}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><div class="folha">
+
+<style>
+.topo{display:flex;align-items:flex-end;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;border-bottom:4px solid var(--ink);padding-bottom:12px}
+.topo h1{font:900 clamp(46px,8vw,88px)/.9 "Libre Franklin","Arial Black",Arial,sans-serif;letter-spacing:-.045em}
+.data{font-size:15px;line-height:1.45;text-align:right}.data b{display:block}
+.menu{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.menu .vao{flex:1}
+#pregao{display:flex;flex-wrap:wrap;gap:4px 26px;font-size:15px;padding:0 0 14px}#pregao div{display:flex;gap:7px}#pregao>span{color:var(--mu)}
+@media(max-width:700px){.data{text-align:left}.menu .vao{display:none}.menu button{flex:1 1 40%}}
+</style>
+<header>
+ <div class="topo"><h1>Arm News</h1><p class="data sans"><b id="dia">São Luís do Maranhão</b><span id="num"></span> <span id="leitura">Sai todas as manhãs</span></p></div>
+ <nav class="menu" aria-label="Edições e ajustes">
+  <button id="ant">← Anterior</button><button id="seg">Seguinte →</button><span class="vao"></span>
+  <button id="b-arq" aria-expanded="false">Arquivo</button><button id="b-cor" aria-expanded="false">Aparência</button><button id="b-inst" hidden>Instalar</button>
+ </nav>
+</header>
+
+<style>
+.gaveta{background:var(--cx);border:1px solid var(--fio);border-radius:6px;padding:16px;margin-bottom:14px}
+.gaveta h2{font-size:24px;margin-bottom:8px}.gaveta input{width:100%;background:var(--bg)}
+#faixa{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}#lista{max-height:300px;overflow:auto;margin-top:10px}
+#lista button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--fio);border-radius:0;font-weight:400}
+#temas,#cores{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+#cores button{display:flex;align-items:center;gap:10px}#cores i{width:34px;height:24px;border-radius:3px;border:1px solid #888}
+.linha{display:flex;gap:8px}.linha input{flex:1}#aviso{margin-top:8px}
+</style>
+<section class="gaveta" id="arq" hidden><h2>Arquivo de edições</h2><label for="busca">Buscar por palavra, assunto ou data</label><input id="busca" type="search" autocomplete="off"><div id="lista"></div></section>
+<section class="gaveta" id="cor" hidden><h2>Aparência do jornal</h2><p>A escolha fica guardada neste aparelho.</p><div id="cores"></div></section>
+<div id="faixa" class="gaveta sans" hidden><span id="faixa-t" role="status"></span><button id="faixa-b"></button></div>
+<div id="pregao" class="sans"></div>
+
+<style>
+#estado{text-align:center;padding:50px 0;font-size:20px}
+.abre{display:grid;grid-template-columns:minmax(0,350px) minmax(0,1fr);gap:32px;padding-bottom:26px;align-items:start}
+.tempo{background:var(--fx);color:#fff;border-radius:6px;overflow:hidden;min-height:350px;display:flex;flex-direction:column;font-family:"Libre Franklin",Arial,sans-serif}
+.tempo .a{padding:16px 18px 0;display:grid;grid-template-columns:1fr 92px;align-items:start;flex:1}
+.tempo h2{font:700 17px/1.3 "Libre Franklin",Arial,sans-serif}.tempo .g{font-weight:900;font-size:74px;line-height:1;letter-spacing:-.04em;margin:8px 0 2px}
+.tempo p{font-size:15px;line-height:1.4}.tempo .p{grid-column:1/-1;margin-top:6px}
+.tempo svg{display:block}.tempo .vista{width:100%;height:64px;margin-top:8px}
+.dias{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:rgba(0,0,0,.28);padding:10px 6px;text-align:center;font-size:14px;line-height:1.35}.dias svg{margin:3px auto;width:32px;height:32px}.dias b{display:block}
+.manchete h2{font-size:clamp(33px,4.7vw,58px);line-height:1.04;margin:4px 0 12px}
+.manchete .sub{font-size:clamp(19px,1.9vw,22px);line-height:1.35;color:var(--mu);margin-bottom:14px}
+.manchete .corpo{columns:2 280px;column-gap:28px}.manchete .corpo p+p{margin-top:8px}
+.chapeu{color:var(--ac);font-weight:700;font-size:15px}
+.efeito{background:var(--cx);border-radius:4px;padding:10px 12px;margin-top:10px;font-size:15px;break-inside:avoid}
+.fontes{font-size:14px;color:var(--mu);margin-top:8px}.fontes a{display:inline-block;padding:3px 0}
+.secao{border-top:2px solid var(--ink);padding-top:8px;margin:14px 0 14px}.secao h2{font:900 26px/1.2 "Libre Franklin",Arial,sans-serif;letter-spacing:-.02em}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));row-gap:24px}
+.cols article{padding:0 18px;border-left:1px solid var(--fio);margin-left:-1px}
+.cols h3{font-size:25px;margin:3px 0 8px}
+.wrap{overflow:hidden;padding-bottom:12px}.wrap .cols{margin-inline:-18px}
+.cad{background:var(--fx);color:#fff;margin-inline:calc(50% - 50vw);padding:14px max(16px,calc(50vw - 583px)) 24px;margin-top:20px}
+.cad .secao{border-color:#fff}.cad a,.cad .chapeu,.cad .fontes{color:#fff}.cad .efeito{background:rgba(0,0,0,.28)}.cad article{border-color:rgba(255,255,255,.35)}.cad h3{font-size:22px}
+footer{padding-top:16px;font-size:14px;color:var(--mu)}
+@media(max-width:800px){.abre{grid-template-columns:minmax(0,1fr);gap:22px}.tempo{min-height:0}}
+</style>
+<main><p id="estado" role="status">Abrindo a edição…</p><div id="edicao"></div></main>
+<footer id="pe" hidden>Resumos feitos por inteligência artificial a partir das fontes citadas. Confira a matéria original antes de decidir algo importante.</footer>
+</div>
+<script>
+{
+const $=i=>document.getElementById(i),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const arr=x=>Array.isArray(x)?x:[],dt=s=>{const[a,m,d]=String(s).split('-').map(Number);return new Date(a,m-1,d)};
+const longa=s=>dt(s).toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+
+/* tempo */
+const nuvem='<path fill="#fff" d="M17 45a10 10 0 0 1 1-20 15 15 0 0 1 28-3 11.500 11.500 0 0 1 1 23z"/>',sol=(x,y,r)=>`<g stroke="#ffd35c" stroke-width="3" stroke-linecap="round">${[...Array(8)].map((_,i)=>{const a=i*Math.PI/4;return`<path d="M${x+(r+4)*Math.cos(a)} ${y+(r+4)*Math.sin(a)}L${x+(r+9)*Math.cos(a)} ${y+(r+9)*Math.sin(a)}"/>`}).join('')}</g><circle cx="${x}" cy="${y}" r="${r}" fill="#ffd35c"/>`;
+const gota='<path stroke="#8fd0ff" stroke-width="3" stroke-linecap="round" d="M21 50l-3 8M33 50l-3 8M45 50l-3 8"/>';
+const ic={sol:['Sol',sol(32,32,13)],parcial:['Sol entre nuvens',sol(42,20,9)+nuvem],nublado:['Nublado',nuvem],chuva:['Chuva',nuvem+gota],trovoada:['Trovoada',nuvem+'<path fill="#ffd35c" d="M34 42l-10 12h7l-3 9 11-13h-7l4-8z"/>']};
+const icone=c=>{const i=ic[c]||ic.nublado;return`<svg viewBox="0 0 64 64" role="img" aria-label="${i[0]}">${i[1]}</svg>`};
+let vista='<svg class="vista" viewBox="0 0 350 64" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="#fff" opacity=".28" d="M0 58H350V64H0z"/>';
+{let x=96;[[46,34,3],[34,25,2],[56,42,4],[40,30,3],[50,38,3],[36,26,2]].forEach(([w,h,n])=>{const t=58-h,s=w/n;vista+=`<path fill="#fff" opacity=".9" d="M${x} ${t}h${w}V58h-${w}zM${x-2} ${t-1}l5 -7h${w-6}l5 7z"/>`;for(let r=0;r<2;r++)for(let i=0;i<n;i++)vista+=`<path fill="var(--fx)" d="M${x+s*i+s/2-3} ${t+(r?h:h/2-1)}v${-h/2+7}q3 -4 6 0v${h/2-7}z"/>`;x+=w});
+vista+='<path fill="#fff" d="M24 52H66L59 60H31zM44 50V12Q66 34 62 50zM41 50V20Q26 38 28 50z"/></svg>'}
+function quadro(t){if(!t)return'<section class="tempo"><div class="a"><h2>São Luís</h2><p class="p">Esta edição não traz a previsão do tempo.</p></div>'+vista+'</section>';
+ const x=[t.chuva!=null?`Chuva ${e(t.chuva)}%`:'',t.vento!=null?`Rajadas de até ${e(t.vento)} km/h`:''].filter(Boolean).join('. ');
+ return`<section class="tempo" aria-label="Previsão do tempo em São Luís"><div class="a"><div><h2>Tempo em São Luís${t.agora!=null?` às ${e(t.hora)}`:''}</h2><p class="g">${e(t.agora??t.max)}°</p><p>${t.agora!=null?`Máxima ${e(t.max)}°, mínima ${e(t.min)}°`:`Mínima de ${e(t.min)}°`}</p></div>${icone(t.condicao)}<p class="p">${e(t.resumo)}${x?`<br>${x}`:''}</p></div>${vista}${arr(t.dias).length?`<div class="dias">${arr(t.dias).slice(0,5).map(d=>`<div><b>${e(dt(d.data).toLocaleDateString('pt-BR',{weekday:'short'}).replace('.',''))}</b>${icone(d.condicao)}${e(d.max)}° ${e(d.min)}°<br>${e(d.chuva)}%</div>`).join('')}</div>`:''}</section>`}
+
+/* edição */
+const fontes=n=>{const f=arr(n.fontes).filter(f=>/^https:\/\//.test(f?.url));return f.length?`<p class="fontes">Fonte: ${f.map(f=>`<a href="${e(f.url)}" target="_blank" rel="noopener">${e(f.nome||'matéria')}</a>`).join(', ')}</p>`:''};
+const efeito=n=>n.efeito?`<p class="efeito"><b>O que muda para você:</b> ${e(n.efeito)}</p>`:'';
+const chap=n=>`<p class="chapeu">${e(n.chapeu||n.tema||'')}${n.continua?' (continuação)':''}</p>`;
+const nota=n=>`<article>${chap(n)}<h3>${e(n.titulo)}</h3><p>${e(n.texto)}</p>${efeito(n)}${fontes(n)}</article>`;
+const bloco=(t,l,c='')=>arr(l).length?`<section class="${c}"><div class="secao"><h2>${t}</h2></div><div class="wrap"><div class="cols">${l.map(nota).join('')}</div></div></section>`:'';
+let ed=[],id=null,vivo=null,total=0;
+const txt=d=>JSON.stringify([d.data,longa(d.data),d.manchete,d.local,d.dia,d.especiais],(k,v)=>k==='url'?undefined:v).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function mostra(){
+ const i=ed.findIndex(d=>d.data===id),d=ed[i];if(!d)return;
+ $('ant').disabled=i>=ed.length-1;$('seg').disabled=i<=0;$('estado').hidden=true;$('pe').hidden=false;
+ $('num').textContent='Edição nº '+(total-i)+'.';$('dia').textContent=longa(d.data).replace(/^./,c=>c.toUpperCase());
+ const hoje=new Date();hoje.setHours(0,0,0,0);const dd=Math.round((hoje-dt(d.data))/864e5);
+ $('leitura').textContent=dd===0?'Edição de hoje':dd===1?'Edição de ontem':i===0?'Última edição publicada':'Edição de arquivo';
+ const p=arr(d.indicadores);$('pregao').innerHTML=p.slice(0,3).map(q=>`<div><span>${e(q.nome)}</span><strong>${e(q.valor)}</strong></div>`).join('')+(p.length?`<span>${e(d.pregao_nota)}</span>`:'');
+ const m=d.manchete;
+ $('edicao').innerHTML='<div class="abre">'+'<div id="q">'+quadro(i===0&&vivo||d.tempo)+'</div>'+(m?`<section class="manchete">${chap(m)}<h2>${e(m.titulo)}</h2><p class="sub">${e(m.linha)}</p><div class="corpo">${String(m.texto||'').split(/\n+/).map(x=>`<p>${e(x)}</p>`).join('')}${efeito(m)}${fontes(m)}</div></section>`:'')+'</div>'
+ +bloco('Local',d.local)+bloco('Assuntos do dia',d.dia)+bloco('Cadernos',d.especiais,'cad')+(d.aviso?`<p class="fontes" style="padding-top:14px">Nota da redação: ${e(d.aviso)}</p>`:'');
+}
+const vai=k=>{const i=ed.findIndex(d=>d.data===id)+k;if(ed[i]){id=ed[i].data;mostra()}};
+$('ant').onclick=()=>vai(1);$('seg').onclick=()=>vai(-1);
+function lista(){const q=$('busca').value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim(),l=ed.filter(d=>txt(d).includes(q));
+ $('lista').innerHTML=l.length?l.map(d=>`<button data-d="${e(d.data)}"><b>${e(dt(d.data).toLocaleDateString('pt-BR'))}</b> ${e(d.manchete?.titulo)}</button>`).join(''):'<p>Nenhuma edição encontrada.</p>'}
+$('busca').oninput=lista;
+$('lista').onclick=v=>{const b=v.target.closest('[data-d]');if(b){id=b.dataset.d;mostra();abre('arq');scrollTo(0,0)}};
+function abre(k){for(const j of['arq','cor']){const h=j!==k||!$(j).hidden;$(j).hidden=h;$('b-'+j).setAttribute('aria-expanded',!h)}if(!$('arq').hidden)lista()}
+$('b-arq').onclick=()=>abre('arq');$('b-cor').onclick=()=>abre('cor');
+
+/* aparência */
+const cores=()=>{$('cores').innerHTML=[['nevoa','Névoa','#f1f1ee','#0f4c8a'],['cinza','Cinza jornal','#dfe2e4','#9c1f2b'],['noite','Azul noite','#0f1a26','#7cc0f5'],['grafite','Grafite','#1b1c1e','#ff9b85']].map(([k,n,a,b])=>`<button data-c="${k}" aria-pressed="${document.documentElement.dataset.cor===k}"><i style="background:linear-gradient(90deg,${a} 65%,${b} 65%)"></i>${n}</button>`).join('')};cores();
+$('cores').onclick=v=>{const b=v.target.closest('[data-c]');if(b){document.documentElement.dataset.cor=b.dataset.c;try{localStorage.setItem('armnews-cor',b.dataset.c)}catch{}cores()}};
+
+$('ant').disabled=$('seg').disabled=true;
+
+/* tempo ao vivo: Open-Meteo, com a última leitura guardada por até 3 horas */
+const cond=c=>c<=1?'sol':c===2?'parcial':c<=48?'nublado':c>=95?'trovoada':'chuva';
+const frase={sol:'Céu aberto.',parcial:'Sol entre nuvens.',nublado:'Céu nublado.',chuva:'Chuva em algum momento do dia.',trovoada:'Possibilidade de trovoada.'};
+function usa(v){vivo=v;const q=$('q');if(q&&id===ed[0]?.data)q.innerHTML=quadro(v)}
+async function tempo(){
+ try{const g=JSON.parse(localStorage.getItem('armnews-tempo'));if(g&&Date.now()-g.em<108e5){usa(g.v);if(Date.now()-g.em<9e5)return}}catch{}
+ try{const x=await(await fetch('https://api.open-meteo.com/v1/forecast?latitude=-2.53&longitude=-44.3&current=temperature_2m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_gusts_10m_max&timezone=America%2FFortaleza&forecast_days=5',{signal:AbortSignal.timeout(8000)})).json();
+  const D=x.daily,l=D.time.map((t,i)=>({data:t,max:Math.round(D.temperature_2m_max[i]),min:Math.round(D.temperature_2m_min[i]),chuva:D.precipitation_probability_max[i],condicao:cond(D.weather_code[i])}));
+  const v={...l[0],agora:Math.round(x.current.temperature_2m),hora:x.current.time.slice(11,16),vento:Math.round(D.wind_gusts_10m_max[0]),resumo:frase[l[0].condicao]+' Fonte: Open‑Meteo.',dias:l.slice(1)};
+  usa(v);try{localStorage.setItem('armnews-tempo',JSON.stringify({em:Date.now(),v}))}catch{}}catch{}
+}
+
+/* edições: indice.json lista as datas; cada dia tem o seu arquivo */
+const pega=async u=>{const x=await fetch(u,{cache:'no-cache'});if(!x.ok)throw Error(x.status);return x.json()};
+let ocupado=false;
+async function carrega(){
+ if(ocupado)return;ocupado=true;
+ try{const dias=arr((await pega('edicoes/indice.json')).edicoes).filter(d=>/^\d{4}-\d\d-\d\d$/.test(d)).sort().reverse();
+  if(!dias.length){$('estado').textContent='A primeira edição ainda não saiu.';return}
+  const topo=ed[0]?.data,junta=d=>{ed=[...ed.filter(o=>o.data!==d.data),d].sort((a,b)=>a.data<b.data?1:-1)};
+  total=dias.length;
+  junta({...await pega(`edicoes/${dias[0]}.json`),data:dias[0]});if(!id||id===topo)id=ed[0].data;mostra();
+  const falta=dias.slice(1,90).filter(d=>!ed.some(o=>o.data===d));
+  const lidas=await Promise.allSettled(falta.map(async d=>({...await pega(`edicoes/${d}.json`),data:d})));
+  lidas.forEach(l=>l.value&&junta(l.value));if(falta.length)mostra();if(!$('arq').hidden)lista();
+ }catch{if(!ed.length)$('estado').textContent='Sem internet e sem edição guardada neste aparelho. Conecte e abra de novo.'}finally{ocupado=false}
+}
+const faixa=(t,b,f)=>{$('faixa-t').textContent=t;$('faixa-b').textContent=b;$('faixa-b').onclick=f;$('faixa').hidden=false};
+let conv=null;addEventListener('beforeinstallprompt',v=>{v.preventDefault();conv=v;$('b-inst').hidden=false});
+$('b-inst').onclick=async()=>{if(conv){conv.prompt();await conv.userChoice;conv=null;$('b-inst').hidden=true}};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){carrega();tempo()}});addEventListener('online',()=>{carrega();tempo()});
+if('serviceWorker'in navigator){let troca=false;const tinha=!!navigator.serviceWorker.controller;
+ navigator.serviceWorker.addEventListener('controllerchange',()=>{if(tinha&&!troca){troca=true;location.reload()}});
+ navigator.serviceWorker.register('sw.js').then(g=>{const avisa=w=>faixa('Nova versão do app disponível.','Atualizar',()=>w.postMessage('ativar'));
+  if(g.waiting&&tinha)avisa(g.waiting);g.addEventListener('updatefound',()=>{const w=g.installing;w.addEventListener('statechange',()=>{if(w.state==='installed'&&navigator.serviceWorker.controller)avisa(w)})})}).catch(()=>{})}
+carrega();tempo();
+}
+</script></body></html>
