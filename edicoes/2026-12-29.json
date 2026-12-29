@@ -1,5 +1,5 @@
 {
- "aviso": "Fontes divergem sobre o tempo: há previsão de até 35 °C hoje em São Luís. A rajada de vento ficou de fora por falta de confirmação. Só uma fonte: a temporada de Pão com Ovo, os números do Rio e a versão da Secretaria de Saúde sobre a limpeza.",
+ "aviso": "Tempo: previsão do Climatempo; a CNN Brasil cita máxima de 35 °C em São Luís. Só uma fonte: a temporada de Pão com Ovo, os números do Rio e os preços do alumínio de hoje. A edição fechou antes do resultado da reunião da ONU.",
  "data": "2026-12-29",
  "dia": [
   {
@@ -14,6 +14,10 @@
     {
      "nome": "NC News",
      "url": "https://ncnews.com.br/2026/12/28/onda-de-calor-inmet-alerta-vermelho/"
+    },
+    {
+     "nome": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/brasil/ate-40oc-inmet-emite-novo-alerta-vermelho-de-grande-perigo-para-onda-de-calor-no-brasil/"
     }
    ],
    "texto": "O novo aviso do Inmet vale durante toda esta quarta-feira, dia 30, para 2.387 municípios de 15 estados e do Distrito Federal. As temperaturas podem ficar 5 °C acima da média. A lista não cobre todas as cidades de cada estado.",
@@ -94,17 +98,17 @@
    "continua": false,
    "fontes": [
     {
-     "nome": "Mining.com",
-     "url": "https://www.mining.com/web/lme-further-cuts-aluminum-backwardation-cap-in-response-to-squeeze/"
+     "nome": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455841/aluminium-hits-18-month-low-as-squeeze-fades-surplus-looms"
     },
     {
-     "nome": "Westmetall",
-     "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash"
+     "nome": "Mining.com",
+     "url": "https://www.mining.com/web/lme-further-cuts-aluminum-backwardation-cap-in-response-to-squeeze/"
     }
    ],
    "tema": "Indústria e alumínio",
-   "texto": "A LME cortou de 0,5% para 0,25% ao dia o teto do prêmio pela entrega imediata. Hoje é o primeiro pregão com a regra, do dia 24. O metal à vista caiu de US$ 2.895 no dia 21 para US$ 2.657 no 24.",
-   "titulo": "Bolsa de Londres aperta de novo a regra do alumínio"
+   "texto": "O contrato de três meses tocou US$ 2.523 por tonelada nesta manhã e depois ficou em US$ 2.578. A bolsa apertou as regras contra a escassez de metal pela quarta vez em um mês, e o mercado espera sobra de oferta.",
+   "titulo": "Alumínio cai ao menor preço em 18 meses na Bolsa de Londres"
   },
   {
    "continua": false,
@@ -210,21 +214,20 @@
  ],
  "local": [
   {
-   "chapeu": "Saúde",
+   "chapeu": "Maranhão",
    "continua": false,
-   "efeito": "a paralisação é da limpeza, não dos médicos. Se o caso não for urgente, ligue antes de ir.",
+   "titulo": "Pai e filha morrem após carro cair em voçoroca de Buriticupu",
+   "texto": "O carro deles caiu na cratera na madrugada de sábado, dia 26. Desde 2025, uma sentença obriga a Prefeitura a isolar e sinalizar as áreas de risco. Em março, a Justiça negou mais prazo. As reportagens não trazem resposta do município sobre o acidente.",
    "fontes": [
     {
-     "nome": "Jornal Pequeno",
-     "url": "https://jornalpequeno.com.br/2026/12/28/terceirizados-do-socorrao-ii-e-hospital-da-crianca-entram-em-greve/"
+     "nome": "O Imparcial",
+     "url": "https://oimparcial.com.br/buriticupu/cidades/2026/12/buriticupu-pai-filha-morrem-vocoroca/"
     },
     {
-     "nome": "Difusora News",
-     "url": "https://difusoranews.com/cerca-de-200-trabalhadores-da-limpeza-hospitalar-cruzam-os-bracos-em-sao-luis/"
+     "nome": "Imirante",
+     "url": "https://m.imirante.com/noticias/buriticupu/2026/12/26/pai-filha-morrem-apos-carro-cair-vocoroca-ma"
     }
-   ],
-   "texto": "Terceirizados do Socorrão II, do Hospital da Criança e de outras unidades cruzaram os braços ontem e cobram 13º e férias. A Secretaria de Saúde nega dever à empresa e diz que as equipes já voltaram ao trabalho.",
-   "titulo": "Limpeza de hospitais de São Luís parou ontem por atraso de pagamento"
+   ]
   },
   {
    "chapeu": "Transporte",
@@ -293,48 +296,52 @@
    {
     "nome": "O Cafezinho",
     "url": "https://www.ocafezinho.com/2026-12-29/conselho-de-seguranca-da-onu-se-reune-na-terca-sobre-o-ataque-a-cuba"
+   },
+   {
+    "nome": "The Tribune",
+    "url": "https://www.tribuneindia.com/news/cuba-military-strikes/unsc-to-hold-emergency-meeting-on-cuba-after-us-strikes-guterres-calls-for-restraint"
    }
   ],
   "linha": "Havana rompeu relações com Washington e diz que não se rende; Lula cobrou reação do Conselho de Segurança",
-  "texto": "Os Estados Unidos bombardearam na madrugada de segunda-feira, dia 28, instalações militares e um estaleiro no porto de Havana. Donald Trump disse que o alvo era um programa de drones e mísseis e ameaçou um novo ataque se Cuba reagir.\nCuba relatou um ferido, nega que houvesse material ofensivo no local e rompeu as relações diplomáticas. O presidente Miguel Díaz-Canel descartou atacar os americanos, mas recusou negociar sob pressão. Aviões militares dos Estados Unidos voltaram a sobrevoar a região nesta madrugada.\nO Conselho de Segurança se reúne ao meio-dia de Brasília, a pedido de Cuba, China e Rússia. O presidente Lula chamou o ataque de inaceitável. A América Latina se dividiu: Brasil e México rejeitaram a operação, enquanto Argentina e Colômbia a apoiaram.",
+  "texto": "Os Estados Unidos bombardearam na madrugada de segunda-feira, dia 28, instalações militares e um estaleiro no porto de Havana. Donald Trump disse que o alvo era um programa de drones e mísseis e ameaçou um novo ataque se Cuba reagir.\nCuba relatou um ferido, nega que houvesse material ofensivo no local e rompeu as relações diplomáticas. O presidente Miguel Díaz-Canel descartou atacar os americanos, mas recusou negociar sob pressão. Aviões militares dos Estados Unidos voltaram a sobrevoar a região nesta madrugada.\nO Conselho de Segurança marcou para o meio-dia de Brasília a reunião de emergência, pedida por Cuba, China e Rússia. O secretário-geral da ONU, António Guterres, pediu contenção. O presidente Lula chamou o ataque de inaceitável. A América Latina se dividiu: Brasil e México rejeitaram a operação, enquanto Argentina e Colômbia a apoiaram.",
   "titulo": "ONU discute hoje o ataque dos Estados Unidos a Cuba"
  },
  "pregao_nota": "28/12; alumínio, 24/12",
  "tempo": {
-  "chuva": 84,
-  "condicao": "chuva",
-  "dias": [
-   {
-    "chuva": 63,
-    "condicao": "chuva",
-    "data": "2026-12-30",
-    "max": 33,
-    "min": 27
-   },
-   {
-    "chuva": 70,
-    "condicao": "chuva",
-    "data": "2026-12-31",
-    "max": 33,
-    "min": 27
-   },
-   {
-    "chuva": 35,
-    "condicao": "chuva",
-    "data": "2027-01-01",
-    "max": 34,
-    "min": 27
-   },
-   {
-    "chuva": 63,
-    "condicao": "chuva",
-    "data": "2027-01-02",
-    "max": 32,
-    "min": 27
-   }
-  ],
   "max": 33,
   "min": 27,
-  "resumo": "Dia quente e de muitas nuvens, com chuva fraca provável. Saia com guarda-chuva."
+  "chuva": 79,
+  "vento": 40,
+  "condicao": "trovoada",
+  "resumo": "Dia quente, com sol, pancadas de chuva e possibilidade de trovoadas. Saia com guarda-chuva.",
+  "dias": [
+   {
+    "data": "2026-12-30",
+    "max": 33,
+    "min": 28,
+    "chuva": 84,
+    "condicao": "trovoada"
+   },
+   {
+    "data": "2026-12-31",
+    "max": 32,
+    "min": 27,
+    "chuva": 86,
+    "condicao": "trovoada"
+   },
+   {
+    "data": "2027-01-01",
+    "max": 32,
+    "min": 27,
+    "condicao": "nublado"
+   },
+   {
+    "data": "2027-01-02",
+    "max": 31,
+    "min": 27,
+    "chuva": 81,
+    "condicao": "trovoada"
+   }
+  ]
  }
 }
