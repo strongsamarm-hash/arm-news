@@ -1,0 +1,289 @@
+{
+ "data": "2026-12-30",
+ "tempo": {
+  "max": 32,
+  "min": 27,
+  "chuva": 90,
+  "vento": 45,
+  "condicao": "trovoada",
+  "resumo": "Dia abafado, com sol entre nuvens, chuva muito provável e chance de trovoadas.",
+  "dias": [
+   {
+    "data": "2026-12-31",
+    "max": 32,
+    "min": 27,
+    "chuva": 80,
+    "condicao": "chuva"
+   },
+   {
+    "data": "2027-01-01",
+    "max": 32,
+    "min": 27,
+    "condicao": "parcial"
+   },
+   {
+    "data": "2027-01-02",
+    "max": 31,
+    "min": 27,
+    "chuva": 80,
+    "condicao": "chuva"
+   },
+   {
+    "data": "2027-01-03",
+    "max": 31,
+    "min": 26,
+    "chuva": 90,
+    "condicao": "chuva"
+   }
+  ]
+ },
+ "indicadores": [
+  {
+   "nome": "Dólar",
+   "valor": "R$ 5,68"
+  },
+  {
+   "nome": "Ibovespa",
+   "valor": "168.225"
+  },
+  {
+   "nome": "Alumínio",
+   "valor": "US$ 2.560"
+  }
+ ],
+ "pregao_nota": "fechamentos de 29/12",
+ "manchete": {
+  "chapeu": "Brasil",
+  "titulo": "Brasil aciona Lei da Reciprocidade contra a União Europeia",
+  "linha": "Governo reage às barreiras ao frango e ao mel, mas ainda não aplicou nenhuma contramedida",
+  "texto": "O governo brasileiro pediu a abertura do processo que pode levar a contramedidas comerciais contra a União Europeia. O pedido foi formalizado na segunda-feira, dia 28, e anunciado ontem pelos ministérios da Agricultura e das Relações Exteriores. Um comitê de ministérios ainda vai analisar o caso.\nDesde 3 de setembro, o bloco restringe a compra de frango e mel do Brasil por causa do uso de antimicrobianos na criação de animais. O governo afirma que uma auditoria europeia teve resultado favorável aos controles brasileiros e que a reabertura vem sendo adiada. Em 2025, o frango rendeu US$ 763 milhões em vendas ao bloco.\nA lei permite suspender concessões comerciais e obrigações ligadas a investimentos e propriedade intelectual. No dia 19 de janeiro, os europeus voltam a discutir a volta do Brasil à lista de fornecedores. A Comissão Europeia propôs a retomada, mas faltou maioria entre os países.",
+  "efeito": "por enquanto, nada. Se as contramedidas saírem, vinhos, azeites e lácteos europeus estão entre os alvos avaliados.",
+  "continua": false,
+  "fontes": [
+   {
+    "nome": "AgFeed",
+    "url": "https://agfeed.com.br/economia/brasil-aciona-lei-de-reciprocidade-contra-ue-por-restricoes-a-carne-de-aves/"
+   },
+   {
+    "nome": "Tribuna do Paraná",
+    "url": "https://www.tribunapr.com.br/noticias/economia/brasil-adota-contramedidas-contra-uniao-europeia-por-restricoes-comerciais/"
+   },
+   {
+    "nome": "ND Mais",
+    "url": "https://ndmais.com.br/politica/brasil-aciona-lei-de-reciprocidade-contra-uniao-europeia-apos-restricoes-a-carne-de-frango-e-ao-mel/"
+   }
+  ]
+ },
+ "local": [
+  {
+   "chapeu": "Maranhão",
+   "titulo": "TCE trava gastos com parte dos R$ 183 milhões do Fundef",
+   "texto": "A decisão provisória, pedida por um deputado de oposição, suspende até 15 de janeiro as despesas com a parcela destinada ao ensino. O abono dos professores ficou de fora. O plenário ainda vai analisar o caso, e o governo não havia se manifestado.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "O Imparcial",
+     "url": "https://oimparcial.com.br/noticias/2026/12/tce-suspende-gastos-do-governo-com-parcela-antecipada-do-fundef/"
+    },
+    {
+     "nome": "Imirante",
+     "url": "https://m.imirante.com/noticias/sao-luis/2026/12/29/ipolitica-tce-restringe-uso-r-183-milhoes-fundef-maranhao"
+    }
+   ]
+  },
+  {
+   "chapeu": "Serviços",
+   "titulo": "Conta de luz começa 2027 sem cobrança extra",
+   "texto": "A Aneel manteve a bandeira verde para janeiro, o quarto mês seguido. Ela indica que a geração de energia está em condição favorável, sem precisar de fontes mais caras.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "O Imparcial",
+     "url": "https://oimparcial.com.br/noticias/2026/12/janeiro-comeca-com-bandeira-verde-e-sem-cobranca-extra-na-conta-de-energia/"
+    }
+   ],
+   "efeito": "a fatura de janeiro vem sem o adicional de bandeira. Só o consumo pesa."
+  },
+  {
+   "chapeu": "Cidade",
+   "titulo": "Hotel no Centro Histórico lota no primeiro Réveillon",
+   "texto": "O Vila Galé Collection Ópera São Luís, aberto em outubro, informa 100% de ocupação na virada. É a primeira unidade da rede no Maranhão.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "O Imparcial",
+     "url": "https://oimparcial.com.br/noticias/2026/12/vila-gale-collection-opera-sao-luis-estreia-no-reveillon-com-100-de-ocupacao/"
+    }
+   ]
+  }
+ ],
+ "dia": [
+  {
+   "chapeu": "Mundo",
+   "titulo": "ONU termina reunião sobre Cuba sem tomar medidas",
+   "texto": "O Conselho de Segurança encerrou a sessão de ontem sem resolução. António Guterres disse que o ataque americano violou o direito internacional, avaliação também de Brasil, China e França. Washington defende a ação como resposta a uma ameaça. Cuba quer acionar a Assembleia Geral.",
+   "continua": true,
+   "fontes": [
+    {
+     "nome": "O Povo",
+     "url": "https://www.opovo.com.br/noticias/mundo/2026/12/30/reuniao-do-conselho-de-seguranca-sobre-cuba-termina-sem-acao-concreta.html"
+    },
+    {
+     "nome": "Observador",
+     "url": "https://observador.pt/2026/12/30/conselho-de-seguranca-da-onu-termina-reuniao-sobre-ataque-a-cuba-sem-tomar-medidas/"
+    }
+   ]
+  },
+  {
+   "chapeu": "Brasil",
+   "titulo": "Anvisa manda recolher lote de água mineral Indaiá",
+   "texto": "O lote 260718, de garrafas de 500 ml sem gás, teve a venda suspensa ontem após a análise achar a bactéria Pseudomonas aeruginosa. O risco é maior para quem tem imunidade baixa. A empresa não havia respondido até a publicação da reportagem.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "O Imparcial",
+     "url": "https://oimparcial.com.br/noticias/2026/12/anvisa-determina-recolhimento-de-lote-de-agua-mineral-indaia-apos-identificar-bacteria/"
+    }
+   ],
+   "efeito": "confira o número na garrafa. Se for 260718, não beba nem use."
+  }
+ ],
+ "especiais": [
+  {
+   "tema": "Economia",
+   "titulo": "Salário mínimo sobe para R$ 1.743 na sexta-feira",
+   "texto": "O valor vale a partir de 1º de janeiro e foi fixado por decreto de 23 de dezembro. O texto também define dois valores para a hora trabalhada.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Presidência da República",
+     "url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm"
+    },
+    {
+     "nome": "JB News",
+     "url": "https://jbnews.com.br/decreto-fixa-salario-minimo-em-r-1-743-em-2027-e-cria-dois-valores-da-hora-trabalhada/"
+    }
+   ],
+   "efeito": "quem paga empregado doméstico ou outro trabalhador pelo piso precisa ajustar o salário de janeiro."
+  },
+  {
+   "tema": "Tecnologia e IA",
+   "titulo": "Invasores copiam código de dois modelos Gemini, do Google",
+   "texto": "A empresa confirmou o ataque, ocorrido no Natal. Segundo as reportagens, a invasão atingiu um ambiente de testes.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Olhar Digital",
+     "url": "https://olhardigital.com.br/2026/12/29/seguranca/hackers-roubam-codigo-de-dois-modelos-de-ia-do-google-durante-o-natal"
+    },
+    {
+     "nome": "Diário de Notícias",
+     "url": "https://www.dn.pt/economia/google-sofre-ciberataque-no-natal-e-confirma-que-foram-copiados-cdigos-de-dois-modelos-gemini"
+    },
+    {
+     "nome": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/29/google-confirma-invasao-roubo-codigo-gemini"
+    }
+   ]
+  },
+  {
+   "tema": "Livros e escrita",
+   "titulo": "Autoras brasileiras aparecem entre os cinco mais vendidos",
+   "texto": "Giuliana Mafra lidera o ranking de 2026 da BookInfo, noticiado no dia 28, com Eu Duvido Você Terminar Este Livro. A cearense Socorro Acioli ficou em quarto, com A Cabeça do Santo.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "NC News",
+     "url": "https://ncnews.com.br/2026/12/28/20-livros-vendidos-brasil-2026-ranking/"
+    }
+   ]
+  },
+  {
+   "tema": "Indústria e alumínio",
+   "titulo": "Alumínio à vista cai a US$ 2.560 e perde o ágio",
+   "texto": "Em Londres, a tonelada para entrega imediata fechou ontem no mesmo valor do contrato de três meses. No dia 24, o metal à vista valia US$ 2.657. Preços iguais sugerem alívio na escassez de curto prazo.",
+   "continua": true,
+   "fontes": [
+    {
+     "nome": "Westmetall",
+     "url": "https://www.westmetall.com/en/markdaten.php"
+    },
+    {
+     "nome": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455841/aluminium-hits-18-month-low-as-squeeze-fades-surplus-looms"
+    }
+   ]
+  },
+  {
+   "tema": "Esportes",
+   "titulo": "Sampaio e Maranhão fazem amistoso hoje em São Luís",
+   "texto": "A agenda do Imirante marca o jogo para as 16h, no Estádio Nhozinho Santos. A partida faz parte da preparação para a temporada de 2027.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Imirante",
+     "url": "https://imirante.com/esporte/agenda/2026/12/30/sampaio-correa-x-maranhao-atletico"
+    }
+   ]
+  },
+  {
+   "tema": "Cultura maranhense",
+   "titulo": "Máquina de Descascar Alho sai em cortejo no dia 1º",
+   "texto": "A charanga completa 41 anos e abre a folia de 2027 em São Luís nesta sexta-feira, primeiro dia do ano.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Jornal Pequeno",
+     "url": "https://jornalpequeno.com.br/2026/12/29/cortejo-da-maquina-de-descascar-alho-anima-sao-luis-nesta-sexta-feira-1o/"
+    },
+    {
+     "nome": "Imirante",
+     "url": "https://m.imirante.com/entretenimento/sao-luis/2026/12/29/maquina-descascar-alho-celebra-41-anos-luis"
+    }
+   ]
+  },
+  {
+   "tema": "Carreira e gestão",
+   "titulo": "Jornada de 42 horas deve entrar no eSocial até 15 de janeiro",
+   "texto": "O novo limite semanal, sem corte de salário e com dois dias de descanso, vale desde 16 de dezembro. Reportagem do dia 26 lembra que sindicatos e empresas têm 90 dias para renegociar acordos. Em dezembro de 2027, o teto cai para 40 horas.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "InfoMoney",
+     "url": "https://www.infomoney.com.br/minhas-financas/fim-da-escala-6x1-e-pejotizacao-devem-marcar-agenda-trabalhista-de-2027/"
+    }
+   ],
+   "efeito": "se você cuida de escalas, confira com o RH se o cadastro da equipe já foi atualizado."
+  },
+  {
+   "tema": "Educação",
+   "titulo": "Educação financeira vira tema obrigatório nas escolas",
+   "texto": "O presidente Lula sancionou a lei, noticiada ontem pelo Senado. O assunto passa a fazer parte dos currículos do ensino fundamental e do médio.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Senado Notícias",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/educacao-financeira-passa-a-ser-tema-obrigatorio-nas-escolas"
+    },
+    {
+     "nome": "BNews",
+     "url": "https://www.bnews.com.br/noticias/politica/lula-sanciona-lei-que-torna-obrigatorio-o-ensino-de-educacao-financeira-nas-escolas-entenda.html"
+    }
+   ]
+  },
+  {
+   "tema": "Turismo e viagens",
+   "titulo": "Lençóis: Barreirinhas e Atins terão taxa de R$ 5 por dia",
+   "texto": "A cobrança começa em 4 de janeiro e vale por pessoa e por dia de passeio. Crianças de 2 a 12 anos pagam metade. Idosos a partir de 60 anos, pessoas com deficiência e moradores não pagam.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "O Imparcial",
+     "url": "https://oimparcial.com.br/turismo-e-viagens/2026/12/barreirinhas-e-atins-comecam-a-cobrar-taxa-de-turismo-de-r-5-em-janeiro/"
+    }
+   ],
+   "efeito": "o pagamento é antecipado, no site da Prefeitura de Barreirinhas. Leve o código à agência do passeio."
+  }
+ ],
+ "aviso": "Uma só fonte: tempo (Meteored), conta de luz, hotel, água Indaiá, livros, amistoso, jornada e taxa dos Lençóis. As notícias do Gemini, do cortejo e da educação financeira se baseiam em títulos e resumos."
+}
