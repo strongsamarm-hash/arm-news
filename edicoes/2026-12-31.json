@@ -1,42 +1,149 @@
 {
+ "aviso": "Educação ficou sem novidade relevante confirmada; a vaga foi para São Luís e Maranhão. Só uma fonte: todas as locais, alerta no celular, Asus, livros, São Silvestre, mostra e aeroportos. As acusações de violação da trégua vêm do governo russo.",
  "data": "2026-12-31",
- "tempo": {
-  "max": 32,
-  "min": 27,
-  "chuva": 65,
-  "vento": 42,
-  "condicao": "chuva",
-  "resumo": "Sol entre nuvens, com pancadas de chuva possíveis, inclusive à noite. Leve capa para a virada.",
-  "dias": [
-   {
-    "data": "2027-01-01",
-    "max": 32,
-    "min": 27,
-    "condicao": "parcial"
-   },
-   {
-    "data": "2027-01-02",
-    "max": 31,
-    "min": 27,
-    "chuva": 80,
-    "condicao": "chuva"
-   },
-   {
-    "data": "2027-01-03",
-    "max": 31,
-    "min": 26,
-    "chuva": 90,
-    "condicao": "chuva"
-   },
-   {
-    "data": "2027-01-04",
-    "max": 32,
-    "min": 25,
-    "chuva": 90,
-    "condicao": "trovoada"
-   }
-  ]
- },
+ "dia": [
+  {
+   "chapeu": "Brasil",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Jornal Pequeno",
+     "url": "https://jornalpequeno.com.br/2026/12/30/moraes-mantem-condenacao-de-27-anos-de-bolsonaro-e-nega-reducao-da-pena/"
+    },
+    {
+     "nome": "France 24",
+     "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261230-el-supremo-de-brasil-decide-mantener-la-pena-de-27-a%C3%B1os-por-golpismo-para-bolsonaro"
+    }
+   ],
+   "texto": "A defesa pedia que a pena de 27 anos e três meses caísse para 22 anos, com base na Lei da Dosimetria. Ontem, o ministro do STF decidiu que o ex-presidente não cumpre os requisitos, por ter sido condenado como líder de organização criminosa.",
+   "titulo": "Moraes nega redução da pena de Bolsonaro"
+  },
+  {
+   "chapeu": "Brasil",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Senado Notícias",
+     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/alerta-no-celular-vai-divulgar-desaparecimento-de-idosos-criancas-e-pcds"
+    }
+   ],
+   "texto": "O Alerta Pri avisará quem estiver na região do sumiço de crianças, adolescentes, idosos ou pessoas com deficiência. As operadoras farão o envio de graça, e uma autoridade validará cada aviso. O governo ainda precisa firmar os convênios.",
+   "titulo": "Nova lei cria alerta no celular para pessoas desaparecidas"
+  }
+ ],
+ "especiais": [
+  {
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "O Tempo",
+     "url": "https://www.otempo.com.br/economia/2026/12/30/bolsa-de-valores-fecha-2026-com-alta-de-4-33-dolar-sobe-4-37-e-vai-a-r-5-727"
+    },
+    {
+     "nome": "NC News",
+     "url": "https://ncnews.com.br/2026/12/30/dolar-ibovespa-fechamento-2026/"
+    }
+   ],
+   "tema": "Economia",
+   "texto": "A moeda subiu 0,89% ontem, no último pregão. O Ibovespa recuou 0,07% no dia e ganhou 4,33% em 2026, bem menos que os 33,66% de 2025. A ata do banco central americano indicou que os juros de lá podem subir em 2027.",
+   "titulo": "Dólar fecha 2026 a R$ 5,73, com alta de 4,37% no ano"
+  },
+  {
+   "continua": false,
+   "efeito": "se você tem um Asus antigo, aperte Windows + R, digite msinfo32 e confira o modelo.",
+   "fontes": [
+    {
+     "nome": "Tecnoblog",
+     "url": "https://tecnoblog.net/noticias/asus-recomenda-aposentar-239-notebooks-antigos/"
+    }
+   ],
+   "tema": "Tecnologia e IA",
+   "texto": "Uma falha no programa do touchpad permite que alguém com acesso limitado ao Windows assuma mais controle da máquina. Não haverá versão corrigida, só uma ferramenta gratuita que remove os arquivos vulneráveis. A lista inclui Z450LA, Z550MA, X555LF e X751LJ.",
+   "titulo": "Asus aconselha parar de usar 239 notebooks antigos"
+  },
+  {
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "O Imparcial",
+     "url": "https://oimparcial.com.br/noticias/2026/12/mercado-editorial-cresce-no-brasil-e-venda-de-livros-ultrapassa-r-28bilhoes-em-2026/"
+    }
+   ],
+   "tema": "Livros e escrita",
+   "texto": "A fatia passou de 28,6% para 34,7% do faturamento, segundo pesquisa da Nielsen noticiada no dia 28. De janeiro a 1º de novembro, o varejo vendeu 54,4 milhões de exemplares, 9,7% a mais. O preço médio foi de R$ 52,07.",
+   "titulo": "Ficção já responde por um terço da receita das livrarias"
+  },
+  {
+   "continua": true,
+   "fontes": [
+    {
+     "nome": "Business Recorder, com Reuters",
+     "url": "https://www.brecorder.com/news/40456031/aluminium-carves-out-fresh-lows-after-middle-east-smelter-returns"
+    },
+    {
+     "nome": "Westmetall",
+     "url": "https://www.westmetall.com/en/markdaten.php"
+    }
+   ],
+   "tema": "Indústria e alumínio",
+   "texto": "A unidade de Al Taweelah, atingida na guerra do Irã, retomou antes do previsto a capacidade de 1,5 milhão de toneladas por ano. Em Londres, o metal à vista fechou ontem a US$ 2.538. Analistas esperam sobra em 2027, embora os estoques sigam muito baixos.",
+   "titulo": "Fundição dos Emirados volta à carga total e alumínio cai mais"
+  },
+  {
+   "continua": true,
+   "fontes": [
+    {
+     "nome": "Times Brasil",
+     "url": "https://timesbrasil.com.br/brasil/sob-altas-temperaturas-quenianos-dominam-a-sao-silvestre-e-e-mantem-jejum-de-titulos-do-brasil/"
+    }
+   ],
+   "tema": "Esportes",
+   "texto": "Samwel Mailu ganhou no masculino e Sheila Chepkirui no feminino, na manhã de hoje, em São Paulo. A brasileira Núbia de Oliveira subiu ao pódio em terceiro. Entre os homens, Wendel Souza foi o melhor do país, em sexto.",
+   "titulo": "Quenianos vencem a São Silvestre; Núbia é terceira"
+  },
+  {
+   "continua": false,
+   "efeito": "quem tem filme pronto encontra as regras no Instagram @tecendo.redes.culturais.",
+   "fontes": [
+    {
+     "nome": "Jornal Pequeno",
+     "url": "https://jornalpequeno.com.br/2026/12/30/mostra-vozes-e-mares-abre-espaco-para-o-cinema-maranhense/"
+    }
+   ],
+   "tema": "Cultura maranhense",
+   "texto": "Cineastas independentes, estudantes e coletivos podem se inscrever. A mostra será em 22 e 23 de janeiro, em coprodução com a Escola de Cinema do Maranhão. A reportagem não informa o local nem o prazo de inscrição.",
+   "titulo": "Mostra Vozes e Marés recebe filmes de realizadores do estado"
+  },
+  {
+   "continua": false,
+   "efeito": "quem pensa em trocar de emprego deve encontrar um mercado mais disputado.",
+   "fontes": [
+    {
+     "nome": "InfoMoney",
+     "url": "https://www.infomoney.com.br/economia/caged-novembro-2026-ritmo-vagas-pior-desde-2020/"
+    },
+    {
+     "nome": "ADVFN",
+     "url": "https://br.advfn.com/jornal/2026/12/brasil-caged-registra-fechamento-de-12-7-mil-vagas-em-novembro-e-tem-o-pior-resultado-para-o-mes-desde-2020-alerta-para-2027"
+    }
+   ],
+   "tema": "Carreira e gestão",
+   "texto": "É o pior novembro do Caged desde 2020. Descontada a inflação, o salário médio de entrada também caiu em um ano, segundo analistas. A XP projeta saldo de 200 mil vagas em 2027, contra cerca de 600 mil em 2026.",
+   "titulo": "País fecha 12,7 mil vagas formais em novembro"
+  },
+  {
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "O Tempo",
+     "url": "https://otempo.com.br/economia/2026/12/30/governo-federal-seleciona-33-aeroportos-em-plano-para-ampliar-acesso-a-destinos-turisticos-do-brasil"
+    }
+   ],
+   "tema": "Turismo e viagens",
+   "texto": "A proposta está em consulta pública até o início de janeiro. À parte, a Embratur sugere atrair voos internacionais diretos para lugares como Barreirinhas, porta dos Lençóis, mas sem cronograma.",
+   "titulo": "Plano federal escolhe 33 aeroportos para destinos turísticos"
+  }
+ ],
  "indicadores": [
   {
    "nome": "Dólar",
@@ -51,222 +158,117 @@
    "valor": "US$ 2.538"
   }
  ],
- "pregao_nota": "fechamentos de 30/12",
- "manchete": {
-  "chapeu": "Mundo",
-  "titulo": "Trégua de Ano-Novo entra em vigor entre Rússia e Ucrânia",
-  "linha": "Pausa vai até 2 de janeiro, e os dois lados devem trocar 700 prisioneiros hoje",
-  "texto": "O cessar-fogo de Ano-Novo entre Rússia e Ucrânia começou às 18h de ontem, no horário de Brasília, meia-noite em Moscou. A previsão é de 48 horas de pausa, até 2 de janeiro.\nO Ministério da Defesa russo disse hoje que suas tropas cumprem o acordo, mas que responderá se houver violação. Nas primeiras horas, não houve relato de descumprimento. As autoridades militares ucranianas pediram que a população continue atenta aos alertas aéreos. Os Estados Unidos mantêm um mecanismo de monitoramento.\nTambém está prevista para hoje a libertação de 700 prisioneiros de guerra, 350 de cada lado. Dois aviões com ucranianos pousaram nesta manhã em Homel, em Belarus, perto da fronteira. A troca encerra uma série que deve devolver mais de 3.400 pessoas. A conclusão ainda não estava confirmada quando a reportagem foi publicada.",
-  "continua": true,
-  "fontes": [
-   {
-    "nome": "24 Notícias",
-    "url": "https://24noticias.sapo.pt/atualidade/artigos/russia-confirma-cumprimento-da-tregua-de-ano-novo-e-prepara-nova-troca-de-prisioneiros-com-a-ucrania"
-   },
-   {
-    "nome": "The Japan Times",
-    "url": "https://www.japantimes.co.jp/news/2026/12/31/world/politics/new-year-ceasefire-russia-ukraine/"
-   }
-  ]
- },
  "local": [
   {
    "chapeu": "Serviços",
-   "titulo": "O que abre e fecha em São Luís na virada",
-   "texto": "Bancos não atendem hoje nem amanhã e voltam na segunda, dia 4. Os supermercados Mateus fecham às 18h de hoje e reabrem no sábado. Nos shoppings, as lojas fecham às 18h ou 19h; amanhã, a maioria abre só a praça de alimentação.",
-   "efeito": "faça as compras até o fim da tarde. Lotéricas e comércio de rua reabrem no sábado.",
    "continua": false,
+   "efeito": "faça as compras da ceia até o fim da tarde. Banco com atendimento presencial, só na segunda, dia 4.",
    "fontes": [
-    {
-     "nome": "O Imparcial",
-     "url": "https://oimparcial.com.br/noticias/2026/12/feriado-de-ano-novo-veja-o-que-abre-e-fecha-em-sao-luis/"
-    },
     {
      "nome": "Imirante",
      "url": "https://imirante.com/noticias/sao-luis/2026/12/30/confira-abre-fecha-ano-novo-luis"
     }
-   ]
+   ],
+   "texto": "Os supermercados do Grupo Mateus e os shoppings encerram mais cedo. Os bancos não atendem no balcão hoje nem amanhã. No dia 1º, supermercados do grupo e lojas de shopping fecham, mas as praças de alimentação dos maiores shoppings abrem das 12h às 22h.",
+   "titulo": "Mercados fecham às 18h hoje; amanhã, quase tudo para"
   },
   {
    "chapeu": "Maranhão",
-   "titulo": "Inmet alerta para chuva forte em 32 cidades do interior",
-   "texto": "O aviso começa às 9h05 de hoje e prevê de 20 a 30 milímetros de chuva por hora, com ventos de 40 a 60 km/h.",
-   "efeito": "se for pegar a estrada hoje, confira no Inmet se o destino está no alerta.",
    "continua": false,
    "fontes": [
     {
-     "nome": "Imirante",
-     "url": "https://imirante.com/noticias/sao-luis/2026/12/31/reveillon-2027-veja-previsao-tempo-luis"
+     "nome": "Jornal Pequeno",
+     "url": "https://jornalpequeno.com.br/2026/12/30/lula-confirma-pedro-lucas-fernandes-como-ministro-da-integracao/"
     }
-   ]
+   ],
+   "texto": "Lula confirmou ontem o deputado do União Brasil, o mais votado do Maranhão em outubro, no lugar de Waldez Góes. A posse está prevista para 5 de janeiro. A pasta tem orçamento inicial de R$ 7,1 bilhões para 2027.",
+   "titulo": "Pedro Lucas Fernandes será ministro da Integração"
   },
   {
-   "chapeu": "Documentos",
-   "titulo": "São Luís ganha novo posto para emitir a identidade nacional",
-   "texto": "A unidade abriu ontem na sede da Secretaria de Segurança Pública e atende de segunda a sexta. O Maranhão já emitiu mais de 2,6 milhões de carteiras desde janeiro de 2024, o equivalente a 37% da população.",
-   "efeito": "a primeira via é gratuita, com agendamento em agendamento.ssp.ma.gov.br.",
+   "chapeu": "Maranhão",
    "continua": false,
+   "efeito": "se tem parente numa dessas cidades, avise hoje. O pedido é no site brasilantenado.org.br ou no 0800 729 2404.",
+   "fontes": [
+    {
+     "nome": "Jornal Pequeno",
+     "url": "https://jornalpequeno.com.br/2026/12/30/moradores-do-ma-podem-solicitar-kit-de-antena-digital-ate-31-de-dezembro/"
+    }
+   ],
+   "texto": "O kit do programa Brasil Antenado é para famílias do CadÚnico de 46 municípios do interior, como Chapadinha, Riachão e Turiaçu. Inclui antena, receptor e instalação, sem mensalidade. São Luís não está na lista.",
+   "titulo": "Hoje é o último dia para pedir antena digital grátis"
+  },
+  {
+   "chapeu": "Cidade",
+   "continua": false,
+   "efeito": "a primeira via é gratuita. Agende em agendamento.ssp.ma.gov.br.",
    "fontes": [
     {
      "nome": "Jornal Pequeno",
      "url": "https://jornalpequeno.com.br/2026/12/31/maranhao-ultrapassa-26-milhoes-de-novas-identidades-emitidas-e-amplia-atendimento-em-sao-luis/"
     }
-   ]
-  },
-  {
-   "chapeu": "Maranhão",
-   "titulo": "Leis mantêm salários de governador e deputados em 2027",
-   "texto": "Carlos Brandão sancionou os textos, publicados na segunda-feira, dia 28. O governador receberá R$ 33.006,39 por mês, e cada deputado estadual, R$ 34.774,64. O governador eleito, Eduardo Braide, toma posse em 6 de janeiro.",
-   "continua": false,
-   "fontes": [
-    {
-     "nome": "Imirante",
-     "url": "https://imirante.com/noticias/sao-luis/2026/12/30/ipolitica-brandao-sanciona-salarios-governador-deputados"
-    }
-   ]
+   ],
+   "texto": "A unidade abriu ontem na sede da Secretaria de Segurança e atende em dias úteis. O Maranhão já emitiu mais de 2,6 milhões de documentos do novo modelo, que usa o CPF como número único.",
+   "titulo": "São Luís ganha novo posto para tirar a carteira de identidade"
   }
  ],
- "dia": [
-  {
-   "chapeu": "Brasil",
-   "titulo": "Lula anuncia mais 21 nomes para o novo ministério",
-   "texto": "Com a lista, o governo terá 41 ministérios. Jorge Viana foi indicado para o Meio Ambiente, e Marina Silva ficou fora da equipe. A posse de Lula e do vice, Geraldo Alckmin, será na terça-feira, dia 5, às 9h30, no Congresso.",
-   "continua": false,
-   "fontes": [
-    {
-     "nome": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa"
-    },
-    {
-     "nome": "Senado Notícias",
-     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/com-publico-mais-proximo-congresso-empossa-lula-na-terca-5-de-janeiro"
-    },
-    {
-     "nome": "InfoMoney",
-     "url": "https://www.infomoney.com.br/politica/quem-e-jorge-viana-indicado-por-lula-para-o-ministerio-do-meio-ambiente/"
-    }
-   ]
-  },
-  {
-   "chapeu": "Brasil",
-   "titulo": "Celulares vão receber alerta sobre pessoas desaparecidas",
-   "texto": "O aviso público servirá para divulgar o desaparecimento de crianças, adolescentes, idosos e pessoas com deficiência, segundo o Senado.",
-   "continua": false,
-   "fontes": [
-    {
-     "nome": "Senado Notícias",
-     "url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/alerta-no-celular-vai-divulgar-desaparecimento-de-idosos-criancas-e-pcds"
-    }
-   ]
-  },
-  {
-   "chapeu": "Brasil",
-   "titulo": "Lei cria cota de produção nacional nos streamings",
-   "texto": "A regra sancionada reserva ao menos 10% do catálogo das plataformas para obras brasileiras. Também cria uma contribuição anual de até 3% do faturamento das empresas.",
-   "continua": false,
-   "fontes": [
-    {
-     "nome": "Agência Brasil",
-     "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sancionada-lei-que-cria-cota-nacional-nos-streamings"
-    }
-   ]
-  }
- ],
- "especiais": [
-  {
-   "tema": "Economia",
-   "titulo": "Dólar e Bolsa fecham 2026 em alta de pouco mais de 4%",
-   "texto": "No último pregão, o dólar subiu 0,89% e o Ibovespa caiu 0,07%. No ano, avançaram 4,37% e 4,33%. Pesou ontem a ata do banco central americano, em que a maioria dos dirigentes vê provável necessidade de novas altas de juros em 2027.",
-   "continua": false,
-   "fontes": [
-    {
-     "nome": "O Tempo",
-     "url": "https://www.otempo.com.br/economia/2026/12/30/bolsa-de-valores-fecha-2026-com-alta-de-4-33-dolar-sobe-4-37-e-vai-a-r-5-727"
-    },
-    {
-     "nome": "Suno",
-     "url": "https://www.suno.com.br/noticias/ibovespa-hoje-30-dezembro-2026-fechamento-vale/"
-    }
-   ]
-  },
-  {
-   "tema": "Tecnologia e IA",
-   "titulo": "Asus recomenda aposentar 239 modelos antigos de notebook",
-   "texto": "O motivo é uma falha de segurança em um driver, o programa que faz o sistema conversar com as peças do computador.",
-   "efeito": "se você usa um notebook Asus antigo, confira se o modelo está na lista.",
-   "continua": false,
-   "fontes": [
-    {
-     "nome": "Tecnoblog",
-     "url": "https://tecnoblog.net/noticias/asus-recomenda-aposentar-239-notebooks-antigos/"
-    }
-   ]
-  },
-  {
-   "tema": "Livros e escrita",
-   "titulo": "Brecht e o criador do Ursinho Pooh entram em domínio público",
-   "texto": "A partir de amanhã, os textos de Bertolt Brecht e A. A. Milne, mortos em 1956, ficam livres no Brasil. Seguem protegidos as ilustrações originais de Pooh, as versões da Disney e parte das obras de Brecht feitas em parceria.",
-   "efeito": "dá para adaptar ou traduzir os textos originais sem pedir licença, mantendo o crédito ao autor.",
-   "continua": false,
-   "fontes": [
-    {
-     "nome": "Por Ao Literário",
-     "url": "https://www.poraoliterario.com/2026/12/ursinho-pooh-e-brecht-caem-em-dominio.html"
-    }
-   ]
-  },
-  {
-   "tema": "Indústria e alumínio",
-   "titulo": "Alumínio recua de novo e fecha a US$ 2.538 em Londres",
-   "texto": "O preço à vista caiu 0,9% ontem e acumula baixa de 4,5% desde o dia 24. O contrato de três meses ficou em US$ 2.532. Os estoques da bolsa diminuíram 1.350 toneladas, para 221.975.",
-   "continua": true,
-   "fontes": [
-    {
-     "nome": "Westmetall",
-     "url": "https://www.westmetall.com/en/markdaten.php"
-    }
-   ]
-  },
-  {
-   "tema": "Esportes",
-   "titulo": "Quenianos vencem a São Silvestre; Núbia de Oliveira é terceira",
-   "texto": "Samwel Mailu e Sheila Chepkirui ganharam a corrida nesta manhã, em São Paulo, sob forte calor. Núbia repetiu o pódio de 2024 e 2025. Entre os homens, o melhor brasileiro foi Wendel Souza, em sexto.",
-   "continua": true,
-   "fontes": [
-    {
-     "nome": "Times Brasil",
-     "url": "https://timesbrasil.com.br/brasil/sob-altas-temperaturas-quenianos-dominam-a-sao-silvestre-e-e-mantem-jejum-de-titulos-do-brasil/"
-    }
-   ]
-  },
-  {
-   "tema": "Cultura maranhense",
-   "titulo": "Kátia Bogéa vai comandar nova fundação do patrimônio",
-   "texto": "A historiadora foi anunciada na terça-feira, dia 29, para a futura Fundação Maranhense do Patrimônio Cultural. Ela presidiu o Iphan de 2016 a 2019, período em que a Unesco reconheceu o Bumba Meu Boi do Maranhão.",
-   "continua": false,
-   "fontes": [
-    {
-     "nome": "Imirante",
-     "url": "https://imirante.com/noticias/sao-luis/2026/12/29/ipolitica-braide-anuncia-denise-duailibe-katia-bogea"
-    }
-   ]
-  },
-  {
-   "tema": "Carreira e gestão",
-   "titulo": "Emprego formal tem o pior novembro desde 2020",
-   "texto": "O país fechou 12,7 mil vagas com carteira, segundo dados divulgados ontem. A XP estima que o saldo anual caia de cerca de 600 mil neste ano para 200 mil em 2027. O comércio eletrônico desloca vagas para armazéns, logística e transporte.",
-   "continua": false,
-   "fontes": [
-    {
-     "nome": "InfoMoney",
-     "url": "https://infomoney.com.br/economia/caged-novembro-2026-ritmo-vagas-pior-desde-2020"
-    },
-    {
-     "nome": "Diário do Grande ABC",
-     "url": "https://www.dgabc.com.br/Noticia/4377041/brasil-perde-12-7-mil-vagas-formais-no-pior-novembro-desde-2020"
-    }
-   ]
-  }
- ],
- "aviso": "Educação e Turismo ficaram sem novidade confirmada. Ministério, alerta no celular, streaming e Asus se baseiam em títulos e resumos. O Inmet prevê mínima de 25 °C hoje. O Japan Times fala em 36 horas de trégua. Várias notícias têm uma só fonte."
+ "manchete": {
+  "chapeu": "Mundo",
+  "continua": true,
+  "fontes": [
+   {
+    "nome": "CNN Portugal",
+    "url": "https://cnnportugal.iol.pt/aominuto/6207bf6c0cf2cc58e7e276ff"
+   },
+   {
+    "nome": "Revista Oeste",
+    "url": "https://revistaoeste.com/mundo/russia-ucrania-tregua-ano-novo-trump/"
+   },
+   {
+    "nome": "AP, via KOSU",
+    "url": "https://www.kosu.org/news/2026-12-31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners"
+   }
+  ],
+  "linha": "Os dois lados soltaram 350 militares cada um ontem e previam repetir a troca hoje",
+  "texto": "A trégua negociada pelos Estados Unidos começou às 18h01 de ontem, no horário de Brasília, e deve durar até 1º de janeiro. Segundo o comando militar ucraniano, ela vale para todas as armas, em todo o território do país e no Mar Negro.\nAntes da pausa, cada lado libertou 350 militares na fronteira com a Bielorrússia. Outros 350 de cada lado deveriam ser soltos hoje. A Rússia diz cumprir o acordo, mas acusa a Ucrânia de 420 violações. Também afirma que os combates diminuíram em toda a frente.\nAs horas anteriores foram violentas. A Ucrânia relatou mortos em Kiev e em outras regiões, e o governador russo de Kursk falou em 19 mortos em Lgov. Uma terceira pausa está prevista de 6 a 8 de janeiro, no Natal ortodoxo. Novas negociações podem ocorrer em Abu Dhabi ainda em janeiro.",
+  "titulo": "Rússia e Ucrânia entram em trégua de Ano-Novo"
+ },
+ "pregao_nota": "fechamentos de 30/12",
+ "tempo": {
+  "chuva": 45,
+  "condicao": "trovoada",
+  "dias": [
+   {
+    "chuva": 20,
+    "condicao": "parcial",
+    "data": "2027-01-01",
+    "max": 31,
+    "min": 28
+   },
+   {
+    "chuva": 55,
+    "condicao": "trovoada",
+    "data": "2027-01-02",
+    "max": 32,
+    "min": 27
+   },
+   {
+    "chuva": 40,
+    "condicao": "trovoada",
+    "data": "2027-01-03",
+    "max": 31,
+    "min": 27
+   },
+   {
+    "chuva": 45,
+    "condicao": "trovoada",
+    "data": "2027-01-04",
+    "max": 31,
+    "min": 27
+   }
+  ],
+  "max": 31,
+  "min": 28,
+  "resumo": "Dia abafado, com nuvens, rajadas de vento e chance de trovoada. À noite, a chance de chuva na virada cai para 15%.",
+  "vento": 53
+ }
 }
