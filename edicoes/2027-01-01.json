@@ -1,0 +1,284 @@
+{
+ "data": "2027-01-01",
+ "tempo": {
+  "max": 31,
+  "min": 27,
+  "chuva": 10,
+  "vento": 38,
+  "condicao": "parcial",
+  "resumo": "Primeiro dia do ano quente, com sol entre nuvens e pouca chance de chuva. A chuva deve voltar amanhã.",
+  "dias": [
+   {
+    "data": "2027-01-02",
+    "max": 32,
+    "min": 27,
+    "chuva": 80,
+    "condicao": "chuva"
+   },
+   {
+    "data": "2027-01-03",
+    "max": 32,
+    "min": 25,
+    "chuva": 80,
+    "condicao": "chuva"
+   },
+   {
+    "data": "2027-01-04",
+    "max": 32,
+    "min": 26,
+    "chuva": 90,
+    "condicao": "trovoada"
+   },
+   {
+    "data": "2027-01-05",
+    "max": 32,
+    "min": 26,
+    "chuva": 90,
+    "condicao": "trovoada"
+   }
+  ]
+ },
+ "indicadores": [
+  {
+   "nome": "Dólar",
+   "valor": "R$ 5,73"
+  },
+  {
+   "nome": "Ibovespa",
+   "valor": "168.097"
+  },
+  {
+   "nome": "Alumínio",
+   "valor": "US$ 2.538"
+  }
+ ],
+ "pregao_nota": "fechamentos de 30/12",
+ "manchete": {
+  "chapeu": "Brasil",
+  "titulo": "Reforma tributária: CBS substitui PIS e Cofins a partir de hoje",
+  "linha": "A nova contribuição federal tem alíquota-padrão de 10,4%, com isenção para a cesta básica",
+  "texto": "A reforma tributária entra hoje em uma nova fase. A Contribuição sobre Bens e Serviços, a CBS, passa a ser cobrada no lugar do PIS e da Cofins, que deixam de existir. O IPI cai a zero para quase todos os produtos, com exceções ligadas à Zona Franca de Manaus.\nSegundo a cartilha do governo federal, os preços não sobem automaticamente. O efeito depende de quanto cada produto já pagava de imposto. Alimentos da Cesta Básica Nacional têm alíquota zero. Serviços de saúde e educação pagam 60% menos que o padrão.\nA próxima etapa é em 2 de fevereiro, com o Imposto Seletivo. Ele atinge cigarros, bebidas alcoólicas e açucaradas, veículos e apostas, entre outros. Até lá, cigarro, bebida alcoólica e carro continuam pagando IPI.",
+  "efeito": "famílias do CadÚnico com renda de até meio salário mínimo por pessoa recebem parte da CBS de volta. Para isso, peça a nota com CPF.",
+  "continua": false,
+  "fontes": [
+   {
+    "nome": "Ministério da Fazenda",
+    "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/arquivo/cartilha-cbs-perguntas-e-respostas/"
+   },
+   {
+    "nome": "Mix Vale",
+    "url": "https://www.mixvale.com.br/2026/10/22/cbs-substitui-pis-e-cofins-a-partir-de-1o-de-janeiro-de-2027/"
+   }
+  ]
+ },
+ "local": [
+  {
+   "chapeu": "Maranhão",
+   "titulo": "Seca leva 22 municípios do Maranhão a decretar emergência",
+   "texto": "A demora das chuvas atrasa o plantio e ameaça o abastecimento. Em Balsas, mais de 6 mil pessoas são afetadas. A lista inclui Icatu, Arari, Penalva e Santa Helena. A Uema avalia que o El Niño pode prolongar a estiagem em 2027.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Jornal Pequeno",
+     "url": "https://jornalpequeno.com.br/2027/01/01/estiagem-ameaca-producao-agricola-e-leva-22-municipios-do-maranhao-a-decretar-emergencia/"
+    }
+   ]
+  },
+  {
+   "chapeu": "Política",
+   "titulo": "Braide assume o governo no dia 6; entrega da faixa está indefinida",
+   "texto": "A posse será às 9h, na Assembleia Legislativa. O governador Carlos Brandão disse que não teve retorno da equipe do eleito sobre a cerimônia da faixa, que é simbólica. A reportagem não traz resposta de Eduardo Braide. Até lá, Brandão segue no cargo.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Imirante",
+     "url": "https://imirante.com/noticias/sao-luis/2026/12/31/ipolitica-brandao-fala-entrega-faixa-braide"
+    },
+    {
+     "nome": "O Imparcial",
+     "url": "https://oimparcial.com.br/politica/2026/12/posse-governador-6-janeiro/"
+    }
+   ]
+  },
+  {
+   "chapeu": "Cidade",
+   "titulo": "Castelão pode receber Vasco x Botafogo em 20 de janeiro",
+   "texto": "O clássico, às 19h, vale pela terceira rodada da Taça Guanabara. A possibilidade foi noticiada pela Rádio Tupi, mas nada é oficial: a tabela da federação do Rio ainda deixa o estádio em aberto.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Jornal Pequeno",
+     "url": "https://jornalpequeno.com.br/2026/12/31/vasco-e-botafogo-podem-disputar-classico-em-sao-luis/"
+    }
+   ],
+   "efeito": "ainda não há jogo confirmado, então desconfie de qualquer oferta de ingresso."
+  }
+ ],
+ "dia": [
+  {
+   "chapeu": "Mundo",
+   "titulo": "Trégua na Ucrânia tem acusações dos dois lados e nova troca de presos",
+   "texto": "Kiev fala em três mortos e 3.940 violações russas; Moscou acusa os ucranianos de 420. Ontem, cada lado soltou mais 350 militares. Há acordo preliminar para outra troca no dia 7. A pausa vai até a virada para 2 de janeiro.",
+   "continua": true,
+   "fontes": [
+    {
+     "nome": "ABC News (Austrália)",
+     "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+    },
+    {
+     "nome": "RFE/RL",
+     "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html"
+    }
+   ]
+  },
+  {
+   "chapeu": "Brasil",
+   "titulo": "Juro do Minha Casa Minha Vida cai para parte da Faixa 3",
+   "texto": "O Conselho Monetário Nacional reduziu as taxas para famílias com renda de R$ 5.000,01 a R$ 7.600. Cotistas do FGTS passam de 7,66% para 7% ao ano; os demais, de 8,16% para 7,5%. A decisão foi na quarta-feira.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Jornal Pequeno",
+     "url": "https://jornalpequeno.com.br/2026/12/31/minha-casa-minha-vida-tera-juros-menores-para-parte-do-publico/"
+    }
+   ],
+   "efeito": "se você está nessa faixa, pergunte ao banco quando a taxa nova começa a valer. A reportagem não informa a data."
+  },
+  {
+   "chapeu": "Brasil",
+   "titulo": "MEI pode faturar até R$ 110 mil por ano e ter dois empregados",
+   "texto": "O limite anual era de R$ 81 mil, com um só empregado. A mudança vale a partir de hoje, e a previsão é de teto de R$ 140 mil em 2028.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "CNN Brasil, via Kiosk News",
+     "url": "https://kiosknews.app/article/e62032dc203f5adf"
+    }
+   ],
+   "efeito": "a contribuição mensal do MEI sobe de R$ 81,05 para R$ 87,15."
+  },
+  {
+   "chapeu": "Brasil",
+   "titulo": "Regras de transição da aposentadoria ficam mais exigentes hoje",
+   "texto": "Na regra de pontos, a soma de idade e contribuição passa a 94 para mulheres e 104 para homens. Na idade progressiva, sobe para 60 e 65 anos. Quem completou os requisitos até ontem mantém o direito pelas regras de 2026.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "CNN Brasil, via Kiosk News",
+     "url": "https://kiosknews.app/article/e62032dc203f5adf"
+    }
+   ],
+   "efeito": "se você está perto de se aposentar, refaça a simulação no Meu INSS."
+  }
+ ],
+ "especiais": [
+  {
+   "tema": "Economia",
+   "titulo": "Novas LCI, LCA, CRI e CRA passam a pagar 5% de imposto",
+   "texto": "O Imposto de Renda é retido na fonte e vale para títulos emitidos ou integralizados a partir de hoje. Aplicações feitas até 31 de dezembro seguem isentas até o vencimento.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "CNN Brasil, via Kiosk News",
+     "url": "https://kiosknews.app/article/e62032dc203f5adf"
+    }
+   ],
+   "efeito": "ao comparar com o CDB, use o rendimento já descontado do imposto."
+  },
+  {
+   "tema": "Tecnologia e IA",
+   "titulo": "Lei dos EUA endurece controle de chips de IA para a China",
+   "texto": "O texto passou no Congresso americano por unanimidade e vale a partir de hoje, sem a assinatura do presidente. A multa por violação sobe de cerca de US$ 374 mil para US$ 1,2 milhão.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Rio Rundown, citando CBS News",
+     "url": "https://riorundown.substack.com/p/ai-news-dec-31-2026-ai-chip-geopolitics"
+    },
+    {
+     "nome": "Business Recorder, com Reuters",
+     "url": "https://www.brecorder.com/news/40456096/aluminium-carves-out-fresh-lows-after-me-smelter-returns"
+    }
+   ]
+  },
+  {
+   "tema": "Livros e escrita",
+   "titulo": "Textos do Ursinho Pooh e de Brecht entram em domínio público",
+   "texto": "No Brasil, ficam livres hoje obras de autores mortos em 1956, como A. A. Milne, Bertolt Brecht e Dom Aquino Corrêa. Traduções têm prazo próprio, e os desenhos originais do Pooh seguem protegidos.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Recorte Lírico",
+     "url": "https://recortelirico.com.br/2026/rafaalexander/dominio-publico-2027-brasil-autores-ursinho-pooh-brecht-lista/"
+    },
+    {
+     "nome": "Porão Literário",
+     "url": "https://www.poraoliterario.com/2026/12/ursinho-pooh-e-brecht-caem-em-dominio.html"
+    }
+   ],
+   "efeito": "quem escreve pode adaptar esses textos a partir do original, sem pedir licença. Peças em coautoria exigem checagem."
+  },
+  {
+   "tema": "Indústria e alumínio",
+   "titulo": "Alumínio em Xangai toca o menor nível desde maio de 2023",
+   "texto": "O contrato mais negociado caiu 2,2% na quarta-feira, para cerca de US$ 2.645 por tonelada. Os estoques em Londres são os menores em 36 anos, e a corretora Sucden avalia que o aperto de curto prazo pode voltar em janeiro.",
+   "continua": true,
+   "fontes": [
+    {
+     "nome": "Business Recorder, com Reuters",
+     "url": "https://www.brecorder.com/news/40456096/aluminium-carves-out-fresh-lows-after-me-smelter-returns"
+    }
+   ]
+  },
+  {
+   "tema": "Esportes",
+   "titulo": "Pimentinha volta ao Sampaio Corrêa para a temporada 2027",
+   "texto": "O retorno do jogador foi noticiado ontem. Na preparação para o ano, o time empatou com o Maranhão Atlético em amistoso no Nhozinho Santos.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Imirante",
+     "url": "https://m.imirante.com/esporte/sao-luis/2026/12/31/pimentinha-volta-sampaio-correa-temporada-2027"
+    },
+    {
+     "nome": "Maranhão Esportes",
+     "url": "https://www.maranhaoesportes.com/pimentinha-esta-de-volta-ao-sampaio-correa/"
+    },
+    {
+     "nome": "Maranhão Esportes",
+     "url": "https://www.maranhaoesportes.com/sampaio-empata-com-o-mac-em-amistoso-no-nhozinho-santos/"
+    }
+   ]
+  },
+  {
+   "tema": "Cultura maranhense",
+   "titulo": "Fuzileiros da Fuzarca sai às 15h de hoje na Madre Deus",
+   "texto": "O bloco, fundado em 1936, abre seu Carnaval de 2027 com cortejo pelo bairro. A concentração é na sede, na Rua Afrânio Peixoto, e o trajeto costuma ir até o Ponto de Fuga. O traje é preto e branco.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Jornal Pequeno",
+     "url": "https://jornalpequeno.com.br/2026/12/29/fuzileiros-da-fuzarca-abre-carnaval-de-2027-com-cortejo-na-madre-deus/"
+    }
+   ]
+  },
+  {
+   "tema": "Carreira e gestão",
+   "titulo": "Licença-paternidade dobra para 10 dias a partir de hoje",
+   "texto": "A lei também garante o emprego até um mês após o fim da licença e cria o salário-paternidade, pago pelo INSS. O prazo sobe para 15 dias em 2028 e pode chegar a 20 em 2029.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "CNN Brasil, via Kiosk News",
+     "url": "https://kiosknews.app/article/e62032dc203f5adf"
+    },
+    {
+     "nome": "Monitor Mercantil",
+     "url": "https://monitormercantil.com.br/jornada-de-trabalho-e-licenca-paternidade-terao-mudancas-em-2027/"
+    }
+   ],
+   "efeito": "quem lidera equipe deve rever escalas e coberturas já em janeiro."
+  }
+ ],
+ "aviso": "Educação e Turismo ficaram sem novidade recente; as vagas foram para Assuntos do dia. Uma só fonte: tempo (Meteored), seca, clássico, juros, MEI, aposentadoria, LCI, alumínio e Fuzileiros. Pimentinha se baseia em títulos. O alumínio do dia 31 não foi confirmado."
+}
