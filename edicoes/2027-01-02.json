@@ -1,0 +1,285 @@
+{
+ "data": "2027-01-02",
+ "tempo": {
+  "max": 30,
+  "min": 27,
+  "chuva": 90,
+  "vento": 33,
+  "condicao": "trovoada",
+  "resumo": "Dia abafado, com nuvens, chuva muito provável e chance de trovoadas. Leve guarda-chuva.",
+  "dias": [
+   {
+    "data": "2027-01-03",
+    "max": 31,
+    "min": 24,
+    "chuva": 80,
+    "condicao": "chuva"
+   },
+   {
+    "data": "2027-01-04",
+    "max": 32,
+    "min": 25,
+    "chuva": 80,
+    "condicao": "trovoada"
+   },
+   {
+    "data": "2027-01-05",
+    "max": 32,
+    "min": 27,
+    "chuva": 90,
+    "condicao": "trovoada"
+   },
+   {
+    "data": "2027-01-06",
+    "max": 31,
+    "min": 26,
+    "chuva": 90,
+    "condicao": "chuva"
+   }
+  ]
+ },
+ "indicadores": [
+  {
+   "nome": "Dólar",
+   "valor": "R$ 5,73"
+  },
+  {
+   "nome": "Ibovespa",
+   "valor": "168.097"
+  },
+  {
+   "nome": "Alumínio",
+   "valor": "US$ 2.485"
+  }
+ ],
+ "pregao_nota": "30/12; alumínio, 31/12",
+ "manchete": {
+  "chapeu": "Mundo",
+  "titulo": "EUA e Israel voltam a atacar o Irã; destino de Khamenei é incerto",
+  "linha": "Ofensiva começou na noite de ontem, e Teerã diz ter revidado contra bases americanas no Golfo",
+  "texto": "Estados Unidos e Israel lançaram uma nova ofensiva conjunta contra o Irã às 19h de ontem, no horário de Brasília. Segundo a Exame, é o maior bombardeio ao país desde julho. Houve explosões em Teerã, Mashhad, Isfahan e outras cidades.\nUm dos alvos foi um abrigo em Mashhad onde estaria o líder supremo, Mojtaba Khamenei. O jornal Haaretz informa que Israel avalia que ele morreu, mas não havia confirmação oficial. Donald Trump falou em 50% a 70% de chance e descartou negociar. A agência iraniana Fars relatou ao menos dois mortos e 20 feridos.\nA Guarda Revolucionária do Irã afirma ter atacado bases usadas pelos americanos na Arábia Saudita, nos Emirados, no Catar e no Kuwait, além de alvos em Haifa. Os danos não foram verificados de forma independente. Ela também proibiu petroleiros de atracar no Golfo Pérsico e no Golfo de Omã.",
+  "continua": false,
+  "fontes": [
+   {
+    "nome": "The New Arab",
+    "url": "https://www.newarab.com/news/us-israel-assess-khamenei-fate-after-strikes-irans-mashhad"
+   },
+   {
+    "nome": "Exame",
+    "url": "https://exame.com/mundo/ataques-dos-eua-e-de-israel-contra-o-ira-o-que-se-sabe-ate-agora/"
+   },
+   {
+    "nome": "Haaretz",
+    "url": "https://www.haaretz.com/israel-news/israel-security/2027-01-02/ty-article/israel-assesses-irans-supreme-leader-mojtaba-khamenei-was-killed-in-strike/000001a2-d5d6-d607-a7ff-ffdfb3940000"
+   },
+   {
+    "nome": "Brasil 247",
+    "url": "https://www.brasil247.com/mundo/ira-proibe-petroleiros-de-atracarem-no-golfo-persico-e-no-mar-de-oma-apos-ataques-de-eua-e-israel/"
+   }
+  ]
+ },
+ "local": [
+  {
+   "chapeu": "Tempo",
+   "titulo": "Maranhão está na área de alerta para tempestade hoje",
+   "texto": "O aviso amarelo do Inmet abrange 21 estados e só deixa de fora RS, ES, DF, AC, RR e AP. A previsão é de até 50 mm de chuva no dia, vento de até 40 km/h e chance de granizo.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "SBT News",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/inmet-emite-alerta-de-tempestade-para-21-estados-neste-sabado-2"
+    },
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados"
+    }
+   ],
+   "efeito": "durante o temporal, tire aparelhos da tomada e não se abrigue debaixo de árvores."
+  },
+  {
+   "chapeu": "Maranhão",
+   "titulo": "Bolão de Colinas leva R$ 129,3 milhões na Mega da Virada",
+   "texto": "A aposta premiada do interior do estado foi dividida em 17 cotas. Cada uma rende cerca de R$ 7,6 milhões.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Imirante",
+     "url": "https://imirante.com/servicos/colinas/2027/01/01/bolao-colinas-ganha-r-129-milhoes-mega-virada"
+    }
+   ],
+   "efeito": "se você apostou, confira o bilhete e guarde-o em lugar seguro."
+  },
+  {
+   "chapeu": "Política",
+   "titulo": "Justiça mantém suspensas promoções na PM e nos Bombeiros",
+   "texto": "O governo do Maranhão tem 48 horas para explicar promoções de militares que foram publicadas. A notícia é de ontem.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Imirante",
+     "url": "https://imirante.com/noticias/sao-luis/2027/01/01/ipolitica-justica-mantem-suspensao-promocoes-militares-ma"
+    }
+   ]
+  },
+  {
+   "chapeu": "Política",
+   "titulo": "Brandão não vai entregar a faixa de governador a Braide",
+   "texto": "Ele disse que a equipe do eleito não respondeu sobre a cerimônia. Brandão irá à posse de Lula, no dia 5, em Brasília. Braide assume no dia 6, às 9h; a faixa é simbólica e não condiciona o mandato.",
+   "continua": true,
+   "fontes": [
+    {
+     "nome": "Cachorrão TV",
+     "url": "https://www.cachorraotv.com.br/post/maranh%C3%A3o-brand%C3%A3o-n%C3%A3o-vai-passar-a-faixa-a-braide-e-vai-%C3%A0-posse-de-lula-em-5-de-janeiro"
+    }
+   ]
+  }
+ ],
+ "dia": [
+  {
+   "chapeu": "Brasil",
+   "titulo": "Notificação de multa de trânsito passa a ser digital",
+   "texto": "A mudança começou ontem e vale em todo o país.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Imirante",
+     "url": "https://imirante.com/noticias/brasil/2027/01/01/notificacoes-multas-passam-digitais-hoje"
+    }
+   ],
+   "efeito": "confira se seus contatos estão atualizados no cadastro de trânsito, para não perder prazo."
+  },
+  {
+   "chapeu": "Brasil",
+   "titulo": "Lula veta trechos da lei que orienta o Orçamento de 2027",
+   "texto": "Um dos vetos derruba a regra que protegeria o Congresso e o Judiciário de cortes. Outros atingem pontos sobre emendas e estatais.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Imirante",
+     "url": "https://imirante.com/noticias/brasil/2027/01/01/ipolitica-lula-veta-protecao-congresso-contra-cortes"
+    },
+    {
+     "nome": "Canal Rural",
+     "url": "https://www.canalrural.com.br/politica/lula-veta-trecho-da-ldo-de-2027-sobre-emendas-estatais-e-bloqueio-de-despesas/"
+    }
+   ]
+  },
+  {
+   "chapeu": "Brasil",
+   "titulo": "Janeiro deve ter chuva acima da média no Nordeste",
+   "texto": "A previsão, divulgada pela Agência Brasil, também inclui áreas do Sudeste.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/janeiro-tera-chuvas-acima-da-media-no-nordeste-e-em-areas-do-sudeste"
+    }
+   ]
+  },
+  {
+   "chapeu": "Mundo",
+   "titulo": "Estados Unidos elevam tarifas sobre veículos do Canadá",
+   "texto": "O aumento também atinge autopeças canadenses e agrava a disputa comercial entre os dois vizinhos.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "DW",
+     "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986"
+    },
+    {
+     "nome": "France 24",
+     "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
+    }
+   ]
+  }
+ ],
+ "especiais": [
+  {
+   "tema": "Economia",
+   "titulo": "Petróleo pode saltar após os novos ataques ao Irã",
+   "texto": "O Brent já havia subido cerca de 7% no dia 31, para US$ 90,33 o barril. O analista Andy Lipow espera mais US$ 5 e vê US$ 100 se a infraestrutura de energia for atingida. Os contratos reabrem amanhã.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "TV Sim Brasil",
+     "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2027/01/02/analistas-preveem-salto-petroleo-trump-ataca-ira"
+    },
+    {
+     "nome": "Exame",
+     "url": "https://exame.com/mundo/ataques-dos-eua-e-de-israel-contra-o-ira-o-que-se-sabe-ate-agora/"
+    }
+   ],
+   "efeito": "se a alta durar, combustível e frete podem ficar mais caros."
+  },
+  {
+   "tema": "Tecnologia e IA",
+   "titulo": "Dezenas de leis estaduais de IA entram em vigor nos EUA",
+   "texto": "Um levantamento do site Geekiki conta 44 leis estaduais que passaram a valer ontem.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Geekiki",
+     "url": "https://geekiki.com/blog/44-leis-de-ia-entram-em-vigor-nos-eua-1-janeiro-2027?lang=en"
+    },
+    {
+     "nome": "The Verge",
+     "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+    }
+   ]
+  },
+  {
+   "tema": "Indústria e alumínio",
+   "titulo": "Alumínio fecha 2026 em queda, a US$ 2.485 em Londres",
+   "texto": "O metal à vista caiu 2,09% no dia 31, e os estoques recuaram para 221.975 toneladas. O fechamento é anterior aos novos ataques ao Irã, país vizinho de grandes fundições do Golfo.",
+   "continua": true,
+   "fontes": [
+    {
+     "nome": "AL Circle",
+     "url": "https://www.alcircle.com/news/lme-closes-2026-with-over-2-drop-in-aluminium-price-inventory-dips-to-221-975t-122601"
+    }
+   ]
+  },
+  {
+   "tema": "Esportes",
+   "titulo": "Palmeiras vai pagar hospedagem do Pinheiro-MA na Copinha",
+   "texto": "O custeio vale para a primeira fase do torneio de base e inclui também o Santa Cruz e o Cascavel.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Imirante",
+     "url": "https://imirante.com/esporte/sao-luis/2027/01/01/palmeiras-vai-pagar-hospedagem-clube-maranhao"
+    }
+   ]
+  },
+  {
+   "tema": "Cultura maranhense",
+   "titulo": "Virada e Madre Deus abrem o clima de Carnaval em São Luís",
+   "texto": "Jegue Folia e Bicho Terra anunciaram a folia de 2027 no palco da Virada. Ontem, blocos tradicionais movimentaram a Madre Deus.",
+   "continua": true,
+   "fontes": [
+    {
+     "nome": "Imirante",
+     "url": "https://imirante.com/entretenimento/sao-luis/2027/01/01/virada-luis-jegue-folia-bicho-terra-anunciam-chegada-carnaval-2027"
+    },
+    {
+     "nome": "Imirante",
+     "url": "https://m.imirante.com/entretenimento/sao-luis/2027/01/01/blocos-tradicionais-movimentam-madre-deus-primeiro-dia-ano"
+    }
+   ]
+  },
+  {
+   "tema": "Carreira e gestão",
+   "titulo": "Senac Maranhão recebe inscrições até segunda-feira",
+   "texto": "São seis vagas em São Luís, pela CLT, com salários de R$ 3.185,86 a R$ 7.289,03. Há postos para contador e técnico em segurança do trabalho, entre outros. A Receita Federal também tem seleção aberta, até 4 de fevereiro.",
+   "continua": false,
+   "fontes": [
+    {
+     "nome": "Imirante",
+     "url": "https://m.imirante.com/servicos/sao-luis/2027/01/01/concursos-abertos-ma-salarios-ate-r-229-mil"
+    }
+   ],
+   "efeito": "a taxa do Senac é de R$ 70 no nível médio e R$ 110 no superior."
+  }
+ ],
+ "aviso": "Livros, Educação e Turismo ficaram sem novidade recente confirmada. Baseiam-se só em títulos ou resumos: Colinas, promoções, multas, Orçamento, chuvas de janeiro, Canadá, leis de IA, Copinha e Carnaval. Uma só fonte: tempo (Meteored), faixa, alumínio e Senac. A situação no Irã muda rapidamente."
+}
